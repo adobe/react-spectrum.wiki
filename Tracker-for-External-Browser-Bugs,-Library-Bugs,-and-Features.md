@@ -17,10 +17,10 @@ These are issues that were originally found, reported, and worked around by the 
 | Bug | Browser   | Chrome  | [Click fired on wrong element in responsive mode](https://bugs.chromium.org/p/chromium/issues/detail?id=1150073) | Rob Snow | 2020-11-17 |
 | Bug | Browser   | Chrome  | [Accessible Name incorrect when self-reference and use aria-label and value](https://bugs.chromium.org/p/chromium/issues/detail?id=1159567) | James Nurthen | 2020-12-16 |
 | Bug | Library   | React   | [React 17.0.0-rc.1 checkboxes and radio groups sometimes fire onChange incorrectly](https://github.com/facebook/react/issues/19841) | Devon Govett | 2020-09-15 |
-| Bug | Library   | Preact  | [`autoFocus` not being applied](https://github.com/testing-library/preact-testing-library/issues/27) | Niklas Mischnic | 2020-08-25 |
-| Bug | Library   | Preact  | [input type=checkbox cannot be a controlled component](https://github.com/preactjs/preact/issues/2714) | Niklas Mischnic | 2020-08-24 |
-| Bug | Library   | Preact  | [Infinite loop caused by unstable context value](https://github.com/preactjs/preact/issues/2715) | Niklas Mischnic | 2020-08-25 |
-| Bug | Library   | Preact  | [onKeyDownCapture and onKeyDown overwrite each other](https://github.com/preactjs/preact/issues/2739) | Niklas Mischnic | 2020-09-02 |
+| Bug | Library   | Preact  | [`autoFocus` not being applied](https://github.com/testing-library/preact-testing-library/issues/27) | Niklas Mischkulnig | 2020-08-25 |
+| Bug | Library   | Preact  | [input type=checkbox cannot be a controlled component](https://github.com/preactjs/preact/issues/2714) | Niklas Mischkulnig | 2020-08-24 |
+| Bug | Library   | Preact  | [Infinite loop caused by unstable context value](https://github.com/preactjs/preact/issues/2715) | Niklas Mischkulnig | 2020-08-25 |
+| Bug | Library   | Preact  | [onKeyDownCapture and onKeyDown overwrite each other](https://github.com/preactjs/preact/issues/2739) | Niklas Mischkulnig | 2020-09-02 |
 | PR | Library    | Preact  | [Fix capturing and non-capturing listeners on the same element](https://github.com/preactjs/preact/pull/2740) | Devon Govett | 2020-09-09 |
 | PR | Library    | Testing library | [Fire mouse events with the correct properties](https://github.com/testing-library/user-event/pull/296) | Devon Govett | 2020-05-22 |
 | Feat | Library  | Quicklink | [Option to use prerender where available?](https://github.com/GoogleChromeLabs/quicklink/issues/191) | Devon Govett | 2020-07-12 |
