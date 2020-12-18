@@ -9,6 +9,8 @@ This page will track the React Spectrum team's contributions to external non-Ado
 | Bug | Browser   | WebKit  | [Safari on iOS fires "pointerenter" with mouse pointerType in addition to touch](https://bugs.webkit.org/show_bug.cgi?id=214609) | Devon Govett | 2020-07-21 |
 | Bug | Browser   | WebKit  | [Safari/VoiceOver BUG: WAI-ARIA Listbox option with aria-labelledby announces as only "text"](https://bugs.webkit.org/show_bug.cgi?id=209279) | Michael Jordan | 2020-03-19 |
 | Bug | Browser   | WebKit  | [aria-modal="true" autofocuses the first focusable child when inside an iframe](https://bugs.webkit.org/show_bug.cgi?id=211934) | Devon Govett | 2020-05-14 |
+| Bug | Browser   | WebKit  | [CSS hover and "pointer: fine" media queries do not evaluate to true with iOS 13.4 mouse support](https://bugs.webkit.org/show_bug.cgi?id=209292) | Devon Govett | 2020-03-19 |
+| Bug | Browser   | WebKit  | [AX: Radiogroup orientation horizontal left and right arrow keys go the wrong way in RTL](https://bugs.webkit.org/show_bug.cgi?id=212560) | Rob Snow | 2020-05-29 |
 | Bug | Browser   | Firefox | [Mouse events not guaranteed to fire after pointer events](https://bugzilla.mozilla.org/show_bug.cgi?id=1675846) | Rob Snow | 2020-11-06 |
 | Bug | Browser   | Chrome  | [Click fired on wrong element in responsive mode](https://bugs.chromium.org/p/chromium/issues/detail?id=1150073) | Rob Snow | 2020-11-17 |
 | Bug | Browser   | Chrome  | [Accessible Name incorrect when self-reference and use aria-label and value](https://bugs.chromium.org/p/chromium/issues/detail?id=1159567) | James Nurthen | 2020-12-16 |
@@ -26,11 +28,22 @@ This page will track the React Spectrum team's contributions to external non-Ado
 
 ## Duplicate issues
 
-These are issues that were not originally opened by the React Spectrum team, but that we ran into.
+These are issues that were not originally opened by the React Spectrum team, but that we ran into and worked around.
 
-| Type | Category | Project | Name | Author | Comment Date |
-| ---- | -------- | ------- | ---- | ------ | ------------ |
-| Feat | Browser  | Chrome  | [ImplementWheelEvent.webkitDirectionInvertedFromDevice ](https://bugs.chromium.org/p/chromium/issues/detail?id=156551) | Devon Govett | 2020-10-29 |
-| Feat | Spec     | UI Events | [Expose 'direction-inversion' in wheel events](https://github.com/w3c/uievents/issues/57) | Devon Govett | 2020-10-29 |
-| Bug | Library   | React   |[Mouseenter event not triggered when cursor moves from disabled button](https://github.com/facebook/react/issues/10109) | Rob Snow | 2020-12-1 |
-| Bug | Browser   | WebKit  | [AX: aria-label and aria-labelledby ignored when for-id association present on form input](https://bugs.webkit.org/show_bug.cgi?id=172464) | Devon Govett | 2020-12-17 |
+| Type | Category  | Project | Name | Author | Comment Date |
+| ---- | --------- | ------- | ---- | ------ | ------------ |
+| Bug  | Browser   | WebKit  | [AX: aria-label and aria-labelledby ignored when for-id association present on form input](https://bugs.webkit.org/show_bug.cgi?id=172464) | Devon Govett | 2020-12-17 |
+| Bug  | Browser   | WebKit  | [Clicking on a non-text input element does not give it focus](https://bugs.webkit.org/show_bug.cgi?id=22261) |
+| Bug  | Browser   | WebKit  | [releasePointerCapture() not working for implicit capture; can't opt-in to pointerenter/leave for touches](https://bugs.webkit.org/show_bug.cgi?id=199803) |
+| Bug  | Browser   | WebKit  | [AX: activedescendant on combobox not honored correctly in VoiceOver](https://bugs.webkit.org/show_bug.cgi?id=167671) |
+| Bug  | Browser   | WebKit  | [aria-selected options in listboxes not properly announced](https://bugs.webkit.org/show_bug.cgi?id=209076) | James Nurthen | 2020-10-07 |
+| Bug  | Browser   | WebKit  | [AX: combobox aria-activedescendant is not read in VoiceOver unless the listbox has `display: none` until input has focus](https://bugs.webkit.org/show_bug.cgi?id=209975) |
+| Bug  | Browser   | Chrome  | [Meter element, and new ARIA meter role, should be exposed via IA2_ROLE_LEVEL_BAR; not ROLE_SYSTEM_PROGRESSBAR](https://bugs.chromium.org/p/chromium/issues/detail?id=944542) |
+| Bug  | Browser   | Firefox | [The left and right keyboard navigation of radio buttons is backwards.](https://bugzilla.mozilla.org/show_bug.cgi?id=1603156) |
+| Bug  | Browser   | Firefox | [calling this.blur() in onfocus handler or this.focus() in an onblur handler do not work](https://bugzilla.mozilla.org/show_bug.cgi?id=53579) |
+| Bug  | Library   | React   | [Mouseenter event not triggered when cursor moves from disabled button](https://github.com/facebook/react/issues/10109) | Rob Snow | 2020-12-1 |
+| Feat | Browser   | Chrome  | [ImplementWheelEvent.webkitDirectionInvertedFromDevice ](https://bugs.chromium.org/p/chromium/issues/detail?id=156551) | Devon Govett | 2020-10-29 |
+| Feat | Browser   | WebKit  | [Enable ability to prevent scrolling in Element.focus()](https://bugs.webkit.org/show_bug.cgi?id=178583) |
+| Feat | Browser   | Firefox | [HTML `<meter>` not spoken by screen readers](https://bugzilla.mozilla.org/show_bug.cgi?id=1460378)
+| Feat | Spec      | UI Events | [Expose 'direction-inversion' in wheel events](https://github.com/w3c/uievents/issues/57) | Devon Govett | 2020-10-29 |
+| Bug  | Spec      | ARIA    | [Combobox shouldn't need aria-controls until the popup is rendered](https://github.com/w3c/aria/issues/1334) | James Nurthen | 2020-10-07 |
