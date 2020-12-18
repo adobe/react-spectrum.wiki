@@ -1,6 +1,8 @@
+This page will track the React Spectrum team's contributions to external non-Adobe libraries, browsers, and specifications.
+
 ## Original issues
 
-This page will track the React Spectrum team's contributions to external non-Adobe libraries, browsers, and specifications.
+These are issues that were originally found, reported, and worked around by the React Spectrum team.
 
 | Type | Category | Project | Name | Author | Submit Date |
 | ---- | -------- | ------- | ---- | ------ | ----------- |
