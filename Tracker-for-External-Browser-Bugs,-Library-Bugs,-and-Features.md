@@ -53,3 +53,11 @@ These are issues that were not originally opened by the React Spectrum team, but
 | Feat | Browser   | Firefox | [HTML `<meter>` not spoken by screen readers](https://bugzilla.mozilla.org/show_bug.cgi?id=1460378)
 | Feat | Spec      | UI Events | [Expose 'direction-inversion' in wheel events](https://github.com/w3c/uievents/issues/57) | Devon Govett | 2020-10-29 |
 | Bug  | Spec      | ARIA    | [Combobox shouldn't need aria-controls until the popup is rendered](https://github.com/w3c/aria/issues/1334) | James Nurthen | 2020-10-07 |
+
+## Duplicate issues we're trying to fix
+
+These are issues that were not originally opened by the React Spectrum team, but that we ran into and are submitting fixes for.
+
+| Type | Category  | Project | Name | Author | Comment Date |
+| ---- | --------- | ------- | ---- | ------ | ------------ |
+| Bug  | CSS Preprocesser   | reduce-css-calc  | [Fix Parse error on custom property fallback](https://github.com/MoOx/reduce-css-calc/pull/68) | Rob Snow | 2020-12-18 |
