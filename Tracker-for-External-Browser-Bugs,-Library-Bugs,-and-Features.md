@@ -27,6 +27,10 @@ These are issues that were originally found, reported, and worked around by the 
 | Bug | Spec      | UI Events | [Update focusin/focusout event order to match implementations?](https://github.com/w3c/uievents/issues/276) | Devon Govett | 2020-08-25 |
 | Feat | Spec     | ECMA 402 | [Add graphics units to NumberFormat](https://github.com/tc39/ecma402/issues/503) | Devon Govett | 2020-09-15 |
 | Feat | Spec     | ECMA 402 | [Add locale sensitive substring matching functions to Intl.Collator](https://github.com/tc39/ecma402/issues/506) | Devon Govet| 2020-10-12 |
+| Bug | Tools   | Talkback  | [Talkback does not act correctly for input type=range which have different max and min](https://issuetracker.google.com/issues/175959402) | James Nurthen | 2020-12-18 |
+| Bug | Tools   | Talkback  | [Talkback acts strangely when step used with input type=range](https://issuetracker.google.com/issues/175917356) | James Nurthen | 2020-12-18 |
+| Bug | Tools   | Talkback  | [Talkback cannot reduce a slider with negative range](https://issuetracker.google.com/issues/175930703) | James Nurthen | 2020-12-18 |
+| Bug | Tools   | Talkback  | [Talkback not reading aria-valuetext on an input type=range](https://issuetracker.google.com/issues/175917355) | James Nurthen | 2020-12-18 |
 
 ## Duplicate issues
 
