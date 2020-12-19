@@ -16,6 +16,10 @@ These are issues that were originally found, reported, and worked around by the 
 | Bug | Browser   | Firefox | [Mouse events not guaranteed to fire after pointer events](https://bugzilla.mozilla.org/show_bug.cgi?id=1675846) | Rob Snow | 2020-11-06 |
 | Bug | Browser   | Chrome  | [Click fired on wrong element in responsive mode](https://bugs.chromium.org/p/chromium/issues/detail?id=1150073) | Rob Snow | 2020-11-17 |
 | Bug | Browser   | Chrome  | [Accessible Name incorrect when self-reference and use aria-label and value](https://bugs.chromium.org/p/chromium/issues/detail?id=1159567) | James Nurthen | 2020-12-16 |
+| Bug | AT   | Talkback  | [Talkback does not act correctly for input type=range which have different max and min](https://issuetracker.google.com/issues/175959402) | James Nurthen | 2020-12-18 |
+| Bug | AT   | Talkback  | [Talkback acts strangely when step used with input type=range](https://issuetracker.google.com/issues/175917356) | James Nurthen | 2020-12-18 |
+| Bug | AT   | Talkback  | [Talkback cannot reduce a slider with negative range](https://issuetracker.google.com/issues/175930703) | James Nurthen | 2020-12-18 |
+| Bug | AT   | Talkback  | [Talkback not reading aria-valuetext on an input type=range](https://issuetracker.google.com/issues/175917355) | James Nurthen | 2020-12-18 |
 | Bug | Library   | React   | [React 17.0.0-rc.1 checkboxes and radio groups sometimes fire onChange incorrectly](https://github.com/facebook/react/issues/19841) | Devon Govett | 2020-09-15 |
 | Bug | Library   | Preact  | [`autoFocus` not being applied](https://github.com/testing-library/preact-testing-library/issues/27) | Niklas Mischkulnig | 2020-08-25 |
 | Bug | Library   | Preact  | [input type=checkbox cannot be a controlled component](https://github.com/preactjs/preact/issues/2714) | Niklas Mischkulnig | 2020-08-24 |
@@ -27,10 +31,6 @@ These are issues that were originally found, reported, and worked around by the 
 | Bug | Spec      | UI Events | [Update focusin/focusout event order to match implementations?](https://github.com/w3c/uievents/issues/276) | Devon Govett | 2020-08-25 |
 | Feat | Spec     | ECMA 402 | [Add graphics units to NumberFormat](https://github.com/tc39/ecma402/issues/503) | Devon Govett | 2020-09-15 |
 | Feat | Spec     | ECMA 402 | [Add locale sensitive substring matching functions to Intl.Collator](https://github.com/tc39/ecma402/issues/506) | Devon Govet| 2020-10-12 |
-| Bug | AT   | Talkback  | [Talkback does not act correctly for input type=range which have different max and min](https://issuetracker.google.com/issues/175959402) | James Nurthen | 2020-12-18 |
-| Bug | AT   | Talkback  | [Talkback acts strangely when step used with input type=range](https://issuetracker.google.com/issues/175917356) | James Nurthen | 2020-12-18 |
-| Bug | AT   | Talkback  | [Talkback cannot reduce a slider with negative range](https://issuetracker.google.com/issues/175930703) | James Nurthen | 2020-12-18 |
-| Bug | AT   | Talkback  | [Talkback not reading aria-valuetext on an input type=range](https://issuetracker.google.com/issues/175917355) | James Nurthen | 2020-12-18 |
 
 ## Duplicate issues
 
