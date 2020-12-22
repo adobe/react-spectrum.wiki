@@ -60,4 +60,4 @@ These are issues that were not originally opened by the React Spectrum team, but
 
 | Type | Category  | Project | Name | Author | Comment Date |
 | ---- | --------- | ------- | ---- | ------ | ------------ |
-| Bug  | CSS Preprocesser   | reduce-css-calc  | ~[Fix Parse error on custom property fallback](https://github.com/MoOx/reduce-css-calc/pull/68)~ Fix in post-css calc once spectrum-css upgrades | Rob Snow | 2020-12-18 |
+| Bug  | CSS Preprocesser   | reduce-css-calc  | ~[Fix Parse error on custom property fallback](https://github.com/MoOx/reduce-css-calc/pull/68)~ Fix in postcss-calc once spectrum-css upgrades | Rob Snow | 2020-12-18 |
