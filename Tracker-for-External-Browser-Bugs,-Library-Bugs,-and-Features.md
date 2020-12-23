@@ -31,6 +31,7 @@ These are issues that were originally found, reported, and worked around by the 
 | Bug | Spec      | UI Events | [Update focusin/focusout event order to match implementations?](https://github.com/w3c/uievents/issues/276) | Devon Govett | 2020-08-25 |
 | Feat | Spec     | ECMA 402 | [Add graphics units to NumberFormat](https://github.com/tc39/ecma402/issues/503) | Devon Govett | 2020-09-15 |
 | Feat | Spec     | ECMA 402 | [Add locale sensitive substring matching functions to Intl.Collator](https://github.com/tc39/ecma402/issues/506) | Devon Govet| 2020-10-12 |
+| Feat | Spec     | HTML | [Support multiple items of the same type in DataTransfer API for drag and drop](https://github.com/whatwg/html/issues/6136) | Devon Govett | 2020-11-08 |
 
 ## Duplicate issues
 
