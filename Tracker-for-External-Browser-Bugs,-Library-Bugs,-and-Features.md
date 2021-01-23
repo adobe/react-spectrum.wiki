@@ -32,6 +32,7 @@ These are issues that were originally found, reported, and worked around by the 
 | Feat | Spec     | ECMA 402 | [Add graphics units to NumberFormat](https://github.com/tc39/ecma402/issues/503) | Devon Govett | 2020-09-15 |
 | Feat | Spec     | ECMA 402 | [Add locale sensitive substring matching functions to Intl.Collator](https://github.com/tc39/ecma402/issues/506) | Devon Govet| 2020-10-12 |
 | Feat | Spec     | HTML | [Support multiple items of the same type in DataTransfer API for drag and drop](https://github.com/whatwg/html/issues/6136) | Devon Govett | 2020-11-08 |
+| Feat | Spec     | UI Events | [A way to determine what the value of an input will be if `beforeinput` is not prevented](https://github.com/w3c/uievents/issues/289) | Devon Govett | 2021-01-22 |
 
 ## Duplicate issues
 
