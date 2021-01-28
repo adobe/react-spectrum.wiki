@@ -34,7 +34,7 @@ These are issues that were originally found, reported, and worked around by the 
 | Feat | Spec     | HTML | [Support multiple items of the same type in DataTransfer API for drag and drop](https://github.com/whatwg/html/issues/6136) | Devon Govett | 2020-11-08 |
 | Feat | Spec     | UI Events | [A way to determine what the value of an input will be if `beforeinput` is not prevented](https://github.com/w3c/uievents/issues/289) | Devon Govett | 2021-01-22 |
 | Bug  | AT       | WebKit | [AX: VoiceOver for iOS does not announce required state for an input with both aria-required="true" and aria-roledescription](https://bugs.webkit.org/show_bug.cgi?id=221065) | Michael Jordan | 2021-01-27 |
-| Bug  | AT       | WebKit | [[iOS] [VoiceOver] [Safari] Element with role="spinbutton" announces with value as a percent, even when no aria-valuemin or aria-valuemax is defined](https://feedbackassistant.apple.com/feedback/8983793) | Michael Jordan | 2021-01-28 |
+| Bug  | AT       | WebKit | [[iOS] [VoiceOver] [Safari] Element with role="spinbutton" announces with value as a percent, even when no aria-valuemin or aria-valuemax is defined](https://bugs.webkit.org/show_bug.cgi?id=221102) | Michael Jordan | 2021-01-28 |
 
 ## Duplicate issues
 
