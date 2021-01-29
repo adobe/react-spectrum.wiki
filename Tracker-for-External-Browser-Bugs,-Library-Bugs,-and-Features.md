@@ -35,7 +35,7 @@ These are issues that were originally found, reported, and worked around by the 
 | Feat | Spec     | UI Events | [A way to determine what the value of an input will be if `beforeinput` is not prevented](https://github.com/w3c/uievents/issues/289) | Devon Govett | 2021-01-22 |
 | Bug  | AT       | WebKit | [AX: VoiceOver for iOS does not announce required state for an input with both aria-required="true" and aria-roledescription](https://bugs.webkit.org/show_bug.cgi?id=221065) | Michael Jordan | 2021-01-27 |
 | Bug  | AT       | WebKit | [[iOS] [VoiceOver] [Safari] Element with role="spinbutton" announces with value as a percent, even when no aria-valuemin or aria-valuemax is defined](https://bugs.webkit.org/show_bug.cgi?id=221102) | Michael Jordan | 2021-01-28 |
-| Bug  | Browser | Firefox | [[Bug] Talkback doesn't explicitly announce aria-disabled `li` element](https://github.com/mozilla-mobile/fenix/issues/17700) | Daniel Lu| 2021-01-29 |
+| Bug  | Browser | Firefox | [[Bug] Talkback doesn't explicitly announce aria-disabled `li` element](https://bugzilla.mozilla.org/show_bug.cgi?id=1689718) | Daniel Lu| 2021-01-29 |
 
 ## Duplicate issues
 
