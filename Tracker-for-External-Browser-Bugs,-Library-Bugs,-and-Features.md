@@ -14,7 +14,8 @@ These are issues that were originally found, reported, and worked around by the 
 | Bug | Browser   | WebKit  | [CSS hover and "pointer: fine" media queries do not evaluate to true with iOS 13.4 mouse support](https://bugs.webkit.org/show_bug.cgi?id=209292) | Devon Govett | 2020-03-19 |
 | Bug | Browser   | WebKit  | [AX: Radiogroup orientation horizontal left and right arrow keys go the wrong way in RTL](https://bugs.webkit.org/show_bug.cgi?id=212560) | Rob Snow | 2020-05-29 |
 | Bug | Browser   | Firefox | [Mouse events not guaranteed to fire after pointer events](https://bugzilla.mozilla.org/show_bug.cgi?id=1675846) | Rob Snow | 2020-11-06 |
-| Bug | Browser   | Chrome  | [Click fired on wrong element in responsive mode](https://bugs.chromium.org/p/chromium/issues/detail?id=1150073) | Rob Snow | 2020-11-17 |
+| Bug | Browser   | Firefox | [Click fired on wrong element in responsive touch simulation mode](https://bugs.chromium.org/p/chromium/issues/detail?id=1150073) | Rob Snow | 2021-02-10 |
+| Bug | Browser   | Chrome  | [Click fired on wrong element in responsive mode](https://bugzilla.mozilla.org/show_bug.cgi?id=1692033) | Rob Snow | 2020-11-17 |
 | Bug | Browser   | Chrome  | [Accessible Name incorrect when self-reference and use aria-label and value](https://bugs.chromium.org/p/chromium/issues/detail?id=1159567) | James Nurthen | 2020-12-16 |
 | Bug | AT   | Talkback  | [Talkback does not act correctly for input type=range which have different max and min](https://issuetracker.google.com/issues/175959402) | James Nurthen | 2020-12-18 |
 | Bug | AT   | Talkback  | [Talkback acts strangely when step used with input type=range](https://issuetracker.google.com/issues/175917356) | James Nurthen | 2020-12-18 |
