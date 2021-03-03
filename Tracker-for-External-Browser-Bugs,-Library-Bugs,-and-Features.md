@@ -13,12 +13,19 @@ These are issues that were originally found, reported, and worked around by the 
 | Bug | Browser   | WebKit  | [aria-modal="true" autofocuses the first focusable child when inside an iframe](https://bugs.webkit.org/show_bug.cgi?id=211934) | Devon Govett | 2020-05-14 |
 | Bug | Browser   | WebKit  | [CSS hover and "pointer: fine" media queries do not evaluate to true with iOS 13.4 mouse support](https://bugs.webkit.org/show_bug.cgi?id=209292) | Devon Govett | 2020-03-19 |
 | Bug | Browser   | WebKit  | [AX: Radiogroup orientation horizontal left and right arrow keys go the wrong way in RTL](https://bugs.webkit.org/show_bug.cgi?id=212560) | Rob Snow | 2020-05-29 |
+| Bug | Browser   | WebKit  | [AX: Updating aria-hidden on a role="row" is not reflected in VoiceOver on iOS](https://bugs.webkit.org/show_bug.cgi?id=222623) | Devon Govett | 2021-03-02 |
+| Bug | Browser   | WebKit  | [AX: Pointer events are not fired by VoiceOver inside iframe](https://bugs.webkit.org/show_bug.cgi?id=222627) | Devon Govett | 2021-03-02 |
+| Bug | Browser   | WebKit  | [pointercancel event not fired on drag start](https://bugs.webkit.org/show_bug.cgi?id=222632) | Devon Govett | 2021-03-02 |
+| Bug | Browser   | WebKit  | [Auto scroll on drag should be enabled on macOS](https://bugs.webkit.org/show_bug.cgi?id=222636) | Devon Govett | 2021-03-02 |
 | Bug | Browser   | Firefox | [Mouse events not guaranteed to fire after pointer events](https://bugzilla.mozilla.org/show_bug.cgi?id=1675846) | Rob Snow | 2020-11-06 |
+| Bug  | Browser | Firefox | [[Bug] Talkback doesn't explicitly announce aria-disabled `li` element](https://bugzilla.mozilla.org/show_bug.cgi?id=1689718) | Daniel Lu| 2021-01-29 |
 | Bug | Browser   | Chrome  | [Accessible Name incorrect when self-reference and use aria-label and value](https://bugs.chromium.org/p/chromium/issues/detail?id=1159567) | James Nurthen | 2020-12-16 |
 | Bug | AT   | Talkback  | [Talkback does not act correctly for input type=range which have different max and min](https://issuetracker.google.com/issues/175959402) | James Nurthen | 2020-12-18 |
 | Bug | AT   | Talkback  | [Talkback acts strangely when step used with input type=range](https://issuetracker.google.com/issues/175917356) | James Nurthen | 2020-12-18 |
 | Bug | AT   | Talkback  | [Talkback cannot reduce a slider with negative range](https://issuetracker.google.com/issues/175930703) | James Nurthen | 2020-12-18 |
 | Bug | AT   | Talkback  | [Talkback not reading aria-valuetext on an input type=range](https://issuetracker.google.com/issues/175917355) | James Nurthen | 2020-12-18 |
+| Bug  | AT       | WebKit | [AX: VoiceOver for iOS does not announce required state for an input with both aria-required="true" and aria-roledescription](https://bugs.webkit.org/show_bug.cgi?id=221065) | Michael Jordan | 2021-01-27 |
+| Bug  | AT       | WebKit | [[iOS] [VoiceOver] [Safari] Element with role="spinbutton" announces with value as a percent, even when no aria-valuemin or aria-valuemax is defined](https://bugs.webkit.org/show_bug.cgi?id=221102) | Michael Jordan | 2021-01-28 |
 | Bug | Library   | React   | [React 17.0.0-rc.1 checkboxes and radio groups sometimes fire onChange incorrectly](https://github.com/facebook/react/issues/19841) | Devon Govett | 2020-09-15 |
 | Bug | Library   | Preact  | [`autoFocus` not being applied](https://github.com/testing-library/preact-testing-library/issues/27) | Niklas Mischkulnig | 2020-08-25 |
 | Bug | Library   | Preact  | [input type=checkbox cannot be a controlled component](https://github.com/preactjs/preact/issues/2714) | Niklas Mischkulnig | 2020-08-24 |
@@ -32,9 +39,6 @@ These are issues that were originally found, reported, and worked around by the 
 | Feat | Spec     | ECMA 402 | [Add locale sensitive substring matching functions to Intl.Collator](https://github.com/tc39/ecma402/issues/506) | Devon Govet| 2020-10-12 |
 | Feat | Spec     | HTML | [Support multiple items of the same type in DataTransfer API for drag and drop](https://github.com/whatwg/html/issues/6136) | Devon Govett | 2020-11-08 |
 | Feat | Spec     | UI Events | [A way to determine what the value of an input will be if `beforeinput` is not prevented](https://github.com/w3c/uievents/issues/289) | Devon Govett | 2021-01-22 |
-| Bug  | AT       | WebKit | [AX: VoiceOver for iOS does not announce required state for an input with both aria-required="true" and aria-roledescription](https://bugs.webkit.org/show_bug.cgi?id=221065) | Michael Jordan | 2021-01-27 |
-| Bug  | AT       | WebKit | [[iOS] [VoiceOver] [Safari] Element with role="spinbutton" announces with value as a percent, even when no aria-valuemin or aria-valuemax is defined](https://bugs.webkit.org/show_bug.cgi?id=221102) | Michael Jordan | 2021-01-28 |
-| Bug  | Browser | Firefox | [[Bug] Talkback doesn't explicitly announce aria-disabled `li` element](https://bugzilla.mozilla.org/show_bug.cgi?id=1689718) | Daniel Lu| 2021-01-29 |
 
 ## Duplicate issues
 
