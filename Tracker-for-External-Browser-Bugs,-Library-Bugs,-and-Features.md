@@ -25,7 +25,8 @@ These are issues that were originally found, reported, and worked around by the 
 | Bug | AT   | Talkback  | [Talkback cannot reduce a slider with negative range](https://issuetracker.google.com/issues/175930703) | James Nurthen | 2020-12-18 |
 | Bug | AT   | Talkback  | [Talkback not reading aria-valuetext on an input type=range](https://issuetracker.google.com/issues/175917355) | James Nurthen | 2020-12-18 |
 | Bug  | AT       | WebKit | [AX: VoiceOver for iOS does not announce required state for an input with both aria-required="true" and aria-roledescription](https://bugs.webkit.org/show_bug.cgi?id=221065) | Michael Jordan | 2021-01-27 |
-| Bug  | AT       | WebKit | [[iOS] [VoiceOver] [Safari] Element with role="spinbutton" announces with value as a percent, even when no aria-valuemin or aria-valuemax is defined](https://bugs.webkit.org/show_bug.cgi?id=221102) | Michael Jordan | 2021-01-28 |
+| Bug  | AT       | WebKit | [AX: [iOS] [VoiceOver] [Safari] Element with role="spinbutton" announces with value as a percent, even when no aria-valuemin or aria-valuemax is defined](https://bugs.webkit.org/show_bug.cgi?id=221102) | Michael Jordan | 2021-01-28 |
+| Bug  | AT       | WebKit | [AX: [iOS] [VoiceOver] [Safari] VoiceOver miscalculates hit target of elements within a Storybook iframe, resulting in unexpected input with the wrong item selected](https://bugs.webkit.org/show_bug.cgi?id=223202) | Michael Jordan | 2021-03-15 |
 | Bug | Library   | React   | [React 17.0.0-rc.1 checkboxes and radio groups sometimes fire onChange incorrectly](https://github.com/facebook/react/issues/19841) | Devon Govett | 2020-09-15 |
 | Bug | Library   | Preact  | [`autoFocus` not being applied](https://github.com/testing-library/preact-testing-library/issues/27) | Niklas Mischkulnig | 2020-08-25 |
 | Bug | Library   | Preact  | [input type=checkbox cannot be a controlled component](https://github.com/preactjs/preact/issues/2714) | Niklas Mischkulnig | 2020-08-24 |
