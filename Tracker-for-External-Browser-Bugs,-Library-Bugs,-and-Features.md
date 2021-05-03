@@ -40,6 +40,8 @@ These are issues that were originally found, reported, and worked around by the 
 | Feat | Spec     | ECMA 402 | [Add locale sensitive substring matching functions to Intl.Collator](https://github.com/tc39/ecma402/issues/506) | Devon Govet| 2020-10-12 |
 | Feat | Spec     | HTML | [Support multiple items of the same type in DataTransfer API for drag and drop](https://github.com/whatwg/html/issues/6136) | Devon Govett | 2020-11-08 |
 | Feat | Spec     | UI Events | [A way to determine what the value of an input will be if `beforeinput` is not prevented](https://github.com/w3c/uievents/issues/289) | Devon Govett | 2021-01-22 |
+| Bug | Spec     | UI Events | [visibilitychange fired in different order when arriving vs departing](https://bugzilla.mozilla.org/show_bug.cgi?id=1708864) | Rob Snow | 2021-04-30 |
+| Bug | Spec     | UI Events | [visibilitychange fires in a bad order](https://bugs.webkit.org/show_bug.cgi?id=225265) | Rob Snow | 2021-04-30 |
 
 ## Duplicate issues
 
