@@ -20,6 +20,7 @@ These are issues that were originally found, reported, and worked around by the 
 | Bug | Browser   | Firefox | [Mouse events not guaranteed to fire after pointer events](https://bugzilla.mozilla.org/show_bug.cgi?id=1675846) | Rob Snow | 2020-11-06 |
 | Bug  | Browser | Firefox | [[Bug] Talkback doesn't explicitly announce aria-disabled `li` element](https://bugzilla.mozilla.org/show_bug.cgi?id=1689718) | Daniel Lu| 2021-01-29 |
 | Bug | Browser   | Chrome  | [Accessible Name incorrect when self-reference and use aria-label and value](https://bugs.chromium.org/p/chromium/issues/detail?id=1159567) | James Nurthen | 2020-12-16 |
+| Bug | Browser   | Chrome  | [VisualViewport resize event never fires inside an iframe](https://bugs.chromium.org/p/chromium/issues/detail?id=1217424) | Devon Govett | 2021-06-07 |
 | Bug | AT   | Talkback  | [Talkback does not act correctly for input type=range which have different max and min](https://issuetracker.google.com/issues/175959402) | James Nurthen | 2020-12-18 |
 | Bug | AT   | Talkback  | [Talkback acts strangely when step used with input type=range](https://issuetracker.google.com/issues/175917356) | James Nurthen | 2020-12-18 |
 | Bug | AT   | Talkback  | [Talkback cannot reduce a slider with negative range](https://issuetracker.google.com/issues/175930703) | James Nurthen | 2020-12-18 |
