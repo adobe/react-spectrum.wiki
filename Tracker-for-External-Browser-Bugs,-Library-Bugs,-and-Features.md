@@ -60,6 +60,7 @@ These are issues that were not originally opened by the React Spectrum team, but
 | Bug  | Browser   | WebKit  | [AX: combobox aria-activedescendant is not read in VoiceOver unless the listbox has `display: none` until input has focus](https://bugs.webkit.org/show_bug.cgi?id=209975) |
 | Bug  | Browser   | Chrome  | [Meter element, and new ARIA meter role, should be exposed via IA2_ROLE_LEVEL_BAR; not ROLE_SYSTEM_PROGRESSBAR](https://bugs.chromium.org/p/chromium/issues/detail?id=944542) |
 | Bug  | Browser   | Chrome  | [compositions should end with "insertFromComposition" input events](https://bugs.chromium.org/p/chromium/issues/detail?id=1022204) | Devon Govett | 2021-01-28 |
+| Bug  | Browser   | Chrome  | [Intl.DateTimeFormat formatting time that matches timezone offset produces 24:00:00](https://bugs.chromium.org/p/chromium/issues/detail?id=1045791) | Devon Govett | 2021-07-14 |
 | Bug  | Browser   | Firefox | [The left and right keyboard navigation of radio buttons is backwards.](https://bugzilla.mozilla.org/show_bug.cgi?id=1603156) |
 | Bug  | Browser   | Firefox | [calling this.blur() in onfocus handler or this.focus() in an onblur handler do not work](https://bugzilla.mozilla.org/show_bug.cgi?id=53579) |
 | Bug  | Library   | React   | [Mouseenter event not triggered when cursor moves from disabled button](https://github.com/facebook/react/issues/10109) | Rob Snow | 2020-12-1 |
