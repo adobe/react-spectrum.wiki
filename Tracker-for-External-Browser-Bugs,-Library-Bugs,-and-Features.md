@@ -17,10 +17,12 @@ These are issues that were originally found, reported, and worked around by the 
 | Bug | Browser   | WebKit  | [AX: Pointer events are not fired by VoiceOver inside iframe](https://bugs.webkit.org/show_bug.cgi?id=222627) | Devon Govett | 2021-03-02 |
 | Bug | Browser   | WebKit  | [pointercancel event not fired on drag start](https://bugs.webkit.org/show_bug.cgi?id=222632) | Devon Govett | 2021-03-02 |
 | Bug | Browser   | WebKit  | [Auto scroll on drag should be enabled on macOS](https://bugs.webkit.org/show_bug.cgi?id=222636) | Devon Govett | 2021-03-02 |
+| Bug | Browser   | WebKit  | [Intl.DateTimeFormat incorrectly parses patterns with 'h' literal](https://bugs.webkit.org/show_bug.cgi?id=229313) | Devon Govett | 2021-08-19 |
 | Bug | Browser   | Firefox | [Mouse events not guaranteed to fire after pointer events](https://bugzilla.mozilla.org/show_bug.cgi?id=1675846) | Rob Snow | 2020-11-06 |
 | Bug  | Browser | Firefox | [[Bug] Talkback doesn't explicitly announce aria-disabled `li` element](https://bugzilla.mozilla.org/show_bug.cgi?id=1689718) | Daniel Lu| 2021-01-29 |
 | Bug | Browser   | Chrome  | [Accessible Name incorrect when self-reference and use aria-label and value](https://bugs.chromium.org/p/chromium/issues/detail?id=1159567) | James Nurthen | 2020-12-16 |
 | Bug | Browser   | Chrome  | [VisualViewport resize event never fires inside an iframe](https://bugs.chromium.org/p/chromium/issues/detail?id=1217424) | Devon Govett | 2021-06-07 |
+| Bug | Browser   | Chrome  | [Intl.DateTimeFormat formatting time that matches timezone offset produces 24:00:00](https://bugs.chromium.org/p/chromium/issues/detail?id=1045791#c7) | Devon Govett | 2021-08-19 |
 | Bug | AT   | Talkback  | [Talkback does not act correctly for input type=range which have different max and min](https://issuetracker.google.com/issues/175959402) | James Nurthen | 2020-12-18 |
 | Bug | AT   | Talkback  | [Talkback acts strangely when step used with input type=range](https://issuetracker.google.com/issues/175917356) | James Nurthen | 2020-12-18 |
 | Bug | AT   | Talkback  | [Talkback cannot reduce a slider with negative range](https://issuetracker.google.com/issues/175930703) | James Nurthen | 2020-12-18 |
@@ -43,6 +45,7 @@ These are issues that were originally found, reported, and worked around by the 
 | Feat | Spec     | UI Events | [A way to determine what the value of an input will be if `beforeinput` is not prevented](https://github.com/w3c/uievents/issues/289) | Devon Govett | 2021-01-22 |
 | Bug | Spec     | UI Events | [visibilitychange fired in different order when arriving vs departing](https://bugzilla.mozilla.org/show_bug.cgi?id=1708864) | Rob Snow | 2021-04-30 |
 | Bug | Spec     | UI Events | [visibilitychange fires in a bad order](https://bugs.webkit.org/show_bug.cgi?id=225265) | Rob Snow | 2021-04-30 |
+| Bug | Spec     | ECMA 402  | [Default hour-cycle computation can resolve to non-preferred hour format](https://github.com/tc39/ecma402/issues/402) | Devon Govett | 2021-08-19 |
 | Bug | Spec     | Typescript | [ResolvedNumberFormatOptions is missing currencySign option](https://github.com/microsoft/TypeScript/issues/43958) | Rob Snow | 2021-05-4 |
 | Bug | Node     | NumberFormat | [Intl.NumberFormat resolvedOptions style is wrong](https://github.com/nodejs/node/issues/39050) | Rob Snow | 2021-06-15 |
 
