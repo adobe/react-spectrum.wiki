@@ -40,12 +40,14 @@ These are issues that were originally found, reported, and worked around by the 
 | Feat | Library  | Quicklink | [Option to use prerender where available?](https://github.com/GoogleChromeLabs/quicklink/issues/191) | Devon Govett | 2020-07-12 |
 | Bug | Spec      | UI Events | [Update focusin/focusout event order to match implementations?](https://github.com/w3c/uievents/issues/276) | Devon Govett | 2020-08-25 |
 | Feat | Spec     | ECMA 402 | [Add graphics units to NumberFormat](https://github.com/tc39/ecma402/issues/503) | Devon Govett | 2020-09-15 |
-| Feat | Spec     | ECMA 402 | [Add locale sensitive substring matching functions to Intl.Collator](https://github.com/tc39/ecma402/issues/506) | Devon Govet| 2020-10-12 |
+| Feat | Spec     | ECMA 402 | [Add locale sensitive substring matching functions to Intl.Collator](https://github.com/tc39/ecma402/issues/506) | Devon Govett | 2020-10-12 |
+| Feat | Spec     | ECMA 402 | [Accessing the sequence of eras of a calendar](https://github.com/tc39/ecma402/issues/598) | Devon Govett | 2021-08-19 |
 | Feat | Spec     | HTML | [Support multiple items of the same type in DataTransfer API for drag and drop](https://github.com/whatwg/html/issues/6136) | Devon Govett | 2020-11-08 |
 | Feat | Spec     | UI Events | [A way to determine what the value of an input will be if `beforeinput` is not prevented](https://github.com/w3c/uievents/issues/289) | Devon Govett | 2021-01-22 |
 | Bug | Spec     | UI Events | [visibilitychange fired in different order when arriving vs departing](https://bugzilla.mozilla.org/show_bug.cgi?id=1708864) | Rob Snow | 2021-04-30 |
 | Bug | Spec     | UI Events | [visibilitychange fires in a bad order](https://bugs.webkit.org/show_bug.cgi?id=225265) | Rob Snow | 2021-04-30 |
 | Bug | Spec     | ECMA 402  | [Default hour-cycle computation can resolve to non-preferred hour format](https://github.com/tc39/ecma402/issues/402) | Devon Govett | 2021-08-19 |
+| Bug | Spec     | Temporal  | [Should PlainYearMonth throw when adding days?](https://github.com/tc39/proposal-temporal/issues/1731) | Devon Govett | 2021-08-19 |
 | Bug | Spec     | Typescript | [ResolvedNumberFormatOptions is missing currencySign option](https://github.com/microsoft/TypeScript/issues/43958) | Rob Snow | 2021-05-4 |
 | Bug | Node     | NumberFormat | [Intl.NumberFormat resolvedOptions style is wrong](https://github.com/nodejs/node/issues/39050) | Rob Snow | 2021-06-15 |
 
