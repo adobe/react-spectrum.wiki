@@ -75,7 +75,7 @@ These are issues that were not originally opened by the React Spectrum team, but
 | Feat | Spec      | UI Events | [Expose 'direction-inversion' in wheel events](https://github.com/w3c/uievents/issues/57) | Devon Govett | 2020-10-29 |
 | Bug  | Spec      | ARIA    | [Combobox shouldn't need aria-controls until the popup is rendered](https://github.com/w3c/aria/issues/1334) | James Nurthen | 2020-10-07 |
 | Bug  | Browser   | Firefox | [[css-grid][flex]Intrinsic size on grid-subflex / subbitem keeps the image width whilst image is resized.](https://bugzilla.mozilla.org/show_bug.cgi?id=1436180) | Rob Snow | 2021-8-20 |
-| Bug  | AT  | aXe | [Bug: does not correctly handle the option to have elements with role="group" in a listbox context ARIA 1.2](https://github.com/dequelabs/axe-core/issues/3152) |  | 2021-9-7 |
+| Bug  | AT  | aXe | [Bug: does not correctly handle the option to have elements with role="group" in a listbox context ARIA 1.2](https://github.com/dequelabs/axe-core/issues/3152) |   | 2021-9-7 |
 
 ## Original issues we haven't tried to fix yet
 
