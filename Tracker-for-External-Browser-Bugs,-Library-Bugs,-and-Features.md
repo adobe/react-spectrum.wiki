@@ -23,6 +23,7 @@ These are issues that were originally found, reported, and worked around by the 
 | Bug | Browser   | Chrome  | [Accessible Name incorrect when self-reference and use aria-label and value](https://bugs.chromium.org/p/chromium/issues/detail?id=1159567) | James Nurthen | 2020-12-16 |
 | Bug | Browser   | Chrome  | [VisualViewport resize event never fires inside an iframe](https://bugs.chromium.org/p/chromium/issues/detail?id=1217424) | Devon Govett | 2021-06-07 |
 | Bug | Browser   | Chrome  | [Intl.DateTimeFormat formatting time that matches timezone offset produces 24:00:00](https://bugs.chromium.org/p/chromium/issues/detail?id=1045791#c7) | Devon Govett | 2021-08-19 |
+| Bug | Browser   | Chrome  | [Intl.DisplayNames returns original string for non-country regions](https://bugs.chromium.org/p/chromium/issues/detail?id=1265993) | Devon Govett | 2021-11-02 |
 | Bug | AT   | Talkback  | [Talkback does not act correctly for input type=range which have different max and min](https://issuetracker.google.com/issues/175959402) | James Nurthen | 2020-12-18 |
 | Bug | AT   | Talkback  | [Talkback acts strangely when step used with input type=range](https://issuetracker.google.com/issues/175917356) | James Nurthen | 2020-12-18 |
 | Bug | AT   | Talkback  | [Talkback cannot reduce a slider with negative range](https://issuetracker.google.com/issues/175930703) | James Nurthen | 2020-12-18 |
