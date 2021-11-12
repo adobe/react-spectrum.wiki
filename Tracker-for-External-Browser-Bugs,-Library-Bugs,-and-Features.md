@@ -51,6 +51,7 @@ These are issues that were originally found, reported, and worked around by the 
 | Bug | Spec     | Temporal  | [Should PlainYearMonth throw when adding days?](https://github.com/tc39/proposal-temporal/issues/1731) | Devon Govett | 2021-08-19 |
 | Bug | Spec     | Typescript | [ResolvedNumberFormatOptions is missing currencySign option](https://github.com/microsoft/TypeScript/issues/43958) | Rob Snow | 2021-05-4 |
 | Bug | Node     | NumberFormat | [Intl.NumberFormat resolvedOptions style is wrong](https://github.com/nodejs/node/issues/39050) | Rob Snow | 2021-06-15 |
+| Bug | AT   | Talkback  | [Click event from TalkBack double tap doesn't have the correct default PointerEvent attributes](https://issuetracker.google.com/issues/206039945) | Daniel Lu | 2021-11-12 |
 
 ## Duplicate issues
 
