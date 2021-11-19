@@ -20,6 +20,7 @@ These are issues that were originally found, reported, and worked around by the 
 | Bug | Browser   | WebKit  | [Intl.DateTimeFormat incorrectly parses patterns with 'h' literal](https://bugs.webkit.org/show_bug.cgi?id=229313) | Devon Govett | 2021-08-19 |
 | Bug | Browser   | Firefox | [Mouse events not guaranteed to fire after pointer events](https://bugzilla.mozilla.org/show_bug.cgi?id=1675846) | Rob Snow | 2020-11-06 |
 | Bug  | Browser | Firefox | [[Bug] Talkback doesn't explicitly announce aria-disabled `li` element](https://bugzilla.mozilla.org/show_bug.cgi?id=1689718) | Daniel Lu| 2021-01-29 |
+| Bug  | Browser | Firefox | [selectstart event does not fire for Select All command](https://bugzilla.mozilla.org/show_bug.cgi?id=1742153) | Devon Govett | 2021-11-19 |
 | Bug | Browser   | Chrome  | [Accessible Name incorrect when self-reference and use aria-label and value](https://bugs.chromium.org/p/chromium/issues/detail?id=1159567) | James Nurthen | 2020-12-16 |
 | Bug | Browser   | Chrome  | [VisualViewport resize event never fires inside an iframe](https://bugs.chromium.org/p/chromium/issues/detail?id=1217424) | Devon Govett | 2021-06-07 |
 | Bug | Browser   | Chrome  | [Intl.DateTimeFormat formatting time that matches timezone offset produces 24:00:00](https://bugs.chromium.org/p/chromium/issues/detail?id=1045791#c7) | Devon Govett | 2021-08-19 |
