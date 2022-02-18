@@ -92,6 +92,7 @@ These are issues that were originally opened by the React Spectrum team and we h
 | Bug | Browser   | WebKit  | [AX: Safari/VoiceOver: Table headers aria-describedby isn't announced by VoiceOver](https://bugs.webkit.org/show_bug.cgi?id=228573) | Daniel Lu | 2021-07-28 |
 | Bug | AT   | VoiceOver  | [AX: [macOS][Accessibility][VoiceOver] VoiceOver fails to announce selected state for rows within WAI-ARIA data grid](https://bugs.webkit.org/show_bug.cgi?id=235068) | Michael Jordan | 2021-01-05 |
 | Bug | AT   | VoiceOver  | [AX: VoiceOver does not announce row/column header and index information when navigating focusable rows or cells within WAI-ARIA data grid](https://bugs.webkit.org/show_bug.cgi?id=236790) | Michael Jordan | 2021-02-17 |
+| Bug | AT   | VoiceOver  | [AX: VoiceOver table navigation breaks when a virtualized data grid scrolls](https://bugs.webkit.org/show_bug.cgi?id=236865) | Michael Jordan | 2021-02-18 |
 
 ## Duplicate issues we're trying to fix
 
