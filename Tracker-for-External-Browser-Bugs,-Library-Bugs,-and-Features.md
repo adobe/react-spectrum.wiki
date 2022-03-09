@@ -53,6 +53,7 @@ These are issues that were originally found, reported, and worked around by the 
 | Bug | Spec     | Typescript | [ResolvedNumberFormatOptions is missing currencySign option](https://github.com/microsoft/TypeScript/issues/43958) | Rob Snow | 2021-05-4 |
 | Bug | Node     | NumberFormat | [Intl.NumberFormat resolvedOptions style is wrong](https://github.com/nodejs/node/issues/39050) | Rob Snow | 2021-06-15 |
 | Bug | AT   | Talkback  | [Click event from TalkBack double tap doesn't have the correct default PointerEvent attributes](https://bugs.chromium.org/p/chromium/issues/detail?id=1271444) | Daniel Lu | 2021-11-12 |
+| Bug | Browser | Chrome  | [ondragstart still fires when pointerdown and mousedown events are defaultPrevented](https://bugs.chromium.org/p/chromium/issues/detail?id=1304488) | Daniel Lu | 2022-3-8 |
 
 ## Duplicate issues
 
