@@ -81,6 +81,7 @@ These are issues that were not originally opened by the React Spectrum team, but
 | Bug  | Browser   | Firefox | [[css-grid][flex]Intrinsic size on grid-subflex / subbitem keeps the image width whilst image is resized.](https://bugzilla.mozilla.org/show_bug.cgi?id=1436180) | Rob Snow | 2021-8-20 |
 | Bug  | AT  | aXe | [Bug: does not correctly handle the option to have elements with role="group" in a listbox context ARIA 1.2](https://github.com/dequelabs/axe-core/issues/3152) |   | 2021-9-7 |
 | Bug  | Browser   | WebKit  | [PointerEvent has 0 as pressure when the input device is not pressure-sensitive](https://bugs.webkit.org/show_bug.cgi?id=206216) | Daniel Lu | 2021-11-10 |
+| Bug  | Browser   | WebKit  | [Interop issue with position: sticky within contain: paint](https://bugs.webkit.org/show_bug.cgi?id=238016)
 
 ## Original issues we haven't tried to fix yet
 
@@ -94,7 +95,6 @@ These are issues that were originally opened by the React Spectrum team and we h
 | Bug | AT   | VoiceOver  | [AX: [macOS][Accessibility][VoiceOver] VoiceOver fails to announce selected state for rows within WAI-ARIA data grid](https://bugs.webkit.org/show_bug.cgi?id=235068) | Michael Jordan | 2021-01-05 |
 | Bug | AT   | VoiceOver  | [AX: VoiceOver does not announce row/column header and index information when navigating focusable rows or cells within WAI-ARIA data grid](https://bugs.webkit.org/show_bug.cgi?id=236790) | Michael Jordan | 2021-02-17 |
 | Bug | AT   | VoiceOver  | [AX: VoiceOver table navigation breaks when a virtualized data grid scrolls](https://bugs.webkit.org/show_bug.cgi?id=236865) | Michael Jordan | 2021-02-18 |
-| Bug | Browser   | WebKit  | [Element with "position: sticky" doesn't stick if parent element has "contain: paint"](https://bugs.webkit.org/show_bug.cgi?id=239357) | Daniel Lu | 2022-04-14 |
 
 ## Duplicate issues we're trying to fix
 
