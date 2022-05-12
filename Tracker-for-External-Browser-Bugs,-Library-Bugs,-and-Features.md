@@ -106,3 +106,9 @@ These are issues that were not originally opened by the React Spectrum team, but
 | ---- | --------- | ------- | ---- | ------ | ------------ |
 | Bug  | CSS Preprocesser   | reduce-css-calc  | ~[Fix Parse error on custom property fallback](https://github.com/MoOx/reduce-css-calc/pull/68)~ Fix in postcss-calc once spectrum-css upgrades | Rob Snow | 2020-12-18 |
 | Bug  | Browser   | Webkit  | ~[pointerdown events are not fired for clicks that follow a drag&drop](https://bugs.webkit.org/show_bug.cgi?id=202287)~ | - | 2019-09-26 |
+
+## Issues that we've encountered and haven't tried to fix/workaround yet
+
+| Type | Category  | Project | Name | Author | Comment Date |
+| ---- | --------- | ------- | ---- | ------ | ------------ |
+| Bug  | Browser | Chrome | [Issue 1293803: Drag event handlers stop working when using custom MIME type with setData on dragstart](https://bugs.chromium.org/p/chromium/issues/detail?id=1293803)
