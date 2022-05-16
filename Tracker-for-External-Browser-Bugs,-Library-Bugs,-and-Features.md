@@ -112,4 +112,4 @@ These are issues that were not originally opened by the React Spectrum team, but
 | Type | Category  | Project | Name | Author | Comment Date |
 | ---- | --------- | ------- | ---- | ------ | ------------ |
 | Bug  | Browser | Chrome | [Issue 1293803: Drag event handlers stop working when using custom MIME type with setData on dragstart](https://bugs.chromium.org/p/chromium/issues/detail?id=1293803)
-| Bug  | AT | Webkit | [Bug 190437 - AX: VoiceOver does not perceive changes to text node content in HTML headings and ARIA headings](https://bugs.webkit.org/show_bug.cgi?id=190437) | - | - |
+| Bug  | AT | Webkit | [Bug 190437 - AX: VoiceOver does not perceive changes to text node content in HTML headings and ARIA headings](https://bugs.webkit.org/show_bug.cgi?id=190437) Seems to be fixed in iOS 15 | - | - |
