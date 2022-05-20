@@ -83,6 +83,7 @@ These are issues that were not originally opened by the React Spectrum team, but
 | Bug  | AT  | aXe | [Bug: does not correctly handle the option to have elements with role="group" in a listbox context ARIA 1.2](https://github.com/dequelabs/axe-core/issues/3152) |   | 2021-9-7 |
 | Bug  | Browser   | WebKit  | [PointerEvent has 0 as pressure when the input device is not pressure-sensitive](https://bugs.webkit.org/show_bug.cgi?id=206216) | Daniel Lu | 2021-11-10 |
 | Bug  | Browser   | WebKit  | [Interop issue with position: sticky within contain: paint](https://bugs.webkit.org/show_bug.cgi?id=238016)
+| Bug  | Browser | Firefox | [Intl.DateTimeFormat: wrong era "A" instead of "AD" for Gregorian calendar using `era: 'short'` option](https://bugzilla.mozilla.org/show_bug.cgi?id=1752253) | Devon Govett | 2022-05-19 |
 
 ## Original issues we haven't tried to fix yet
 
