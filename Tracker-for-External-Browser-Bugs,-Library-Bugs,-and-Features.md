@@ -99,6 +99,7 @@ These are issues that were originally opened by the React Spectrum team and we h
 | Bug | AT   | VoiceOver  | [AX: VoiceOver does not announce row/column header and index information when navigating focusable rows or cells within WAI-ARIA data grid](https://bugs.webkit.org/show_bug.cgi?id=236790) | Michael Jordan | 2021-02-17 |
 | Bug | AT   | VoiceOver  | [AX: VoiceOver table navigation breaks when a virtualized data grid scrolls](https://bugs.webkit.org/show_bug.cgi?id=236865) | Michael Jordan | 2021-02-18 |
 | Bug | AT   | VoiceOver  | [Talkback doesn't fire a click on a visually hidden element with specific devices](https://issuetracker.google.com/issues/229646660) | Daniel Lu | 2022-04-19 |
+| Bug | Browser   | WebKit  | [Text within dragged element is dimmed on iPad](https://bugs.webkit.org/show_bug.cgi?id=223595) | Devon Govett | 2021-03-22  |
 
 ## Duplicate issues we're trying to fix
 
