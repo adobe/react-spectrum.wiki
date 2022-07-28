@@ -5,3 +5,4 @@ Welcome to the react-spectrum wiki!
 * [Release notes](https://react-spectrum.adobe.com/releases/index.html)
 * [Roadmap](https://github.com/adobe/react-spectrum/projects/1)
 * [Tracker for External Browser Bugs, Library Bugs, and Features](https://github.com/adobe/react-spectrum/wiki/Tracker-for-External-Browser-Bugs,-Library-Bugs,-and-Features)
+* [Frequently Asked Questions (FAQs)](https://github.com/adobe/react-spectrum/wiki/Frequently-Asked-Questions-(FAQs))
