@@ -4,4 +4,9 @@ Tooltips need to be accessible to keyboard and screen reader users, so we want t
 
 If you need to display some additional context, consider using [ContextualHelp](https://react-spectrum.adobe.com/react-spectrum/ContextualHelp.html).
 
+## Why don't Buttons use a pointer cursor?
+
+This matches Spectrum's cursor guidelines, which specify that most clickable elements (with the exception of links), should use an arrow cursor for all states, including hover and down.
+
+The intent is to better match native browser `<button>` behavior, the [CSS spec](https://www.w3.org/TR/CSS2/ui.html), [Microsoft interface guidelines](https://docs.microsoft.com/en-us/windows/apps/design/input/mouse-interactions#cursors) and [Apple interface guidelines](https://developer.apple.com/design/human-interface-guidelines/inputs/pointing-devices/).
  
