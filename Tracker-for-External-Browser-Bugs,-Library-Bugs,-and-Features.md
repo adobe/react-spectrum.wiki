@@ -102,6 +102,7 @@ These are issues that were originally opened by the React Spectrum team and we h
 | Bug | AT   | VoiceOver  | [Talkback doesn't fire a click on a visually hidden element with specific devices](https://issuetracker.google.com/issues/229646660) | Daniel Lu | 2022-04-19 |
 | Bug | Browser   | WebKit  | [Text within dragged element is dimmed on iPad](https://bugs.webkit.org/show_bug.cgi?id=223595) | Devon Govett | 2021-03-22  |
 | Bug | Browser   | Firefox  | [Incorrect height measured when "overflow" style is changed in textarea](https://bugzilla.mozilla.org/show_bug.cgi?id=1787062) | Daniel Lu | 2022-08-24  |
+| Bug | Browser   | Firefox  | [Scroll position of textarea is lost if "overflow" style is modified](https://bugzilla.mozilla.org/show_bug.cgi?id=1787969) | Daniel Lu | 2022-08-29  |
 
 ## Duplicate issues we're trying to fix
 
