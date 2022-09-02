@@ -18,6 +18,7 @@ These are issues that were originally found, reported, and worked around by the 
 | Bug | Browser   | WebKit  | [pointercancel event not fired on drag start](https://bugs.webkit.org/show_bug.cgi?id=222632) | Devon Govett | 2021-03-02 |
 | Bug | Browser   | WebKit  | [Auto scroll on drag should be enabled on macOS](https://bugs.webkit.org/show_bug.cgi?id=222636) | Devon Govett | 2021-03-02 |
 | Bug | Browser   | WebKit  | [Intl.DateTimeFormat incorrectly parses patterns with 'h' literal](https://bugs.webkit.org/show_bug.cgi?id=229313) | Devon Govett | 2021-08-19 |
+| Bug | Browser   | WebKit  | [dragleave and drop events are not fired if dropEffect is set to link on iOS](https://bugs.webkit.org/show_bug.cgi?id=244701) | 2022-09-01 |
 | Bug | Browser   | WebKit  | [AX: Label of aria grid is not announced when contained within a main landmark](https://bugs.webkit.org/show_bug.cgi?id=239920) | Devon Govett | 2022-04-29 |
 | Bug | Browser   | WebKit  | [ Intl.DateTimeFormat returns ethiopic-amete-alem rather than ethioaa for calendar in resolvedOptions](https://bugs.webkit.org/show_bug.cgi?id=241564) | Devon Govett | 2022-06-13 |
 | Bug | Browser   | Firefox | [Mouse events not guaranteed to fire after pointer events](https://bugzilla.mozilla.org/show_bug.cgi?id=1675846) | Rob Snow | 2020-11-06 |
@@ -27,6 +28,9 @@ These are issues that were originally found, reported, and worked around by the 
 | Bug | Browser   | Chrome  | [VisualViewport resize event never fires inside an iframe](https://bugs.chromium.org/p/chromium/issues/detail?id=1217424) | Devon Govett | 2021-06-07 |
 | Bug | Browser   | Chrome  | [Intl.DateTimeFormat formatting time that matches timezone offset produces 24:00:00](https://bugs.chromium.org/p/chromium/issues/detail?id=1045791#c7) | Devon Govett | 2021-08-19 |
 | Bug | Browser   | Chrome  | [Intl.DisplayNames returns original string for non-country regions](https://bugs.chromium.org/p/chromium/issues/detail?id=1265993) | Devon Govett | 2021-11-02 |
+| Bug | Browser | Chrome  | [ondragstart still fires when pointerdown and mousedown events are defaultPrevented](https://bugs.chromium.org/p/chromium/issues/detail?id=1304488) | Daniel Lu | 2022-03-08 |
+| Bug | Browser | Chrome  | [Touch-drag: dragend's dataTransfer's dropEffect is always "none", even when set in dragover](https://bugs.chromium.org/p/chromium/issues/detail?id=1353951) | Daniel Lu | 2022-08-17 |
+| Bug | Browser   | Chrome  | [dataTransfer.effectAllowed is always "copyMove" on Android](https://bugs.chromium.org/p/chromium/issues/detail?id=1359182) | Devon Govett | 2022-09-01 |
 | Bug | AT   | Talkback  | [Talkback does not act correctly for input type=range which have different max and min](https://issuetracker.google.com/issues/175959402) | James Nurthen | 2020-12-18 |
 | Bug | AT   | Talkback  | [Talkback acts strangely when step used with input type=range](https://issuetracker.google.com/issues/175917356) | James Nurthen | 2020-12-18 |
 | Bug | AT   | Talkback  | [Talkback cannot reduce a slider with negative range](https://issuetracker.google.com/issues/175930703) | James Nurthen | 2020-12-18 |
@@ -55,8 +59,6 @@ These are issues that were originally found, reported, and worked around by the 
 | Bug | Spec     | Typescript | [ResolvedNumberFormatOptions is missing currencySign option](https://github.com/microsoft/TypeScript/issues/43958) | Rob Snow | 2021-05-4 |
 | Bug | Node     | NumberFormat | [Intl.NumberFormat resolvedOptions style is wrong](https://github.com/nodejs/node/issues/39050) | Rob Snow | 2021-06-15 |
 | Bug | AT   | Talkback  | [Click event from TalkBack double tap doesn't have the correct default PointerEvent attributes](https://bugs.chromium.org/p/chromium/issues/detail?id=1271444) | Daniel Lu | 2021-11-12 |
-| Bug | Browser | Chrome  | [ondragstart still fires when pointerdown and mousedown events are defaultPrevented](https://bugs.chromium.org/p/chromium/issues/detail?id=1304488) | Daniel Lu | 2022-3-8 |
-| Bug | Browser | Chrome  | [Touch-drag: dragend's dataTransfer's dropEffect is always "none", even when set in dragover](https://bugs.chromium.org/p/chromium/issues/detail?id=1353951) | Daniel Lu | 2022-8-17 |
 
 ## Duplicate issues
 
@@ -70,22 +72,25 @@ These are issues that were not originally opened by the React Spectrum team, but
 | Bug  | Browser   | WebKit  | [AX: activedescendant on combobox not honored correctly in VoiceOver](https://bugs.webkit.org/show_bug.cgi?id=167671) |
 | Bug  | Browser   | WebKit  | [aria-selected options in listboxes not properly announced](https://bugs.webkit.org/show_bug.cgi?id=209076) | James Nurthen | 2020-10-07 |
 | Bug  | Browser   | WebKit  | [AX: combobox aria-activedescendant is not read in VoiceOver unless the listbox has `display: none` until input has focus](https://bugs.webkit.org/show_bug.cgi?id=209975) |
+| Feat | Browser   | WebKit  | [Enable ability to prevent scrolling in Element.focus()](https://bugs.webkit.org/show_bug.cgi?id=178583) |
+| Bug  | Browser   | WebKit  | [PointerEvent has 0 as pressure when the input device is not pressure-sensitive](https://bugs.webkit.org/show_bug.cgi?id=206216) | Daniel Lu | 2021-11-10 |
+| Bug  | Browser   | WebKit  | [Interop issue with position: sticky within contain: paint](https://bugs.webkit.org/show_bug.cgi?id=238016)
+| Bug  | Browser | WebKit | [dataTransfer.effectAllowed returns "all" when it's set to "copy" or "move" during dragstart](https://bugs.webkit.org/show_bug.cgi?id=178058) | Devon Govett | 2022-09-01 |
+| Bug  | Browser | WebKit | [modifier key state flags do not function on drag events](https://bugs.webkit.org/show_bug.cgi?id=77465) | Devon Govett | 2022-09-01 |
+| Bug  | Browser | WebKit | [MouseEvent altKey property only changes on dragStart](https://bugs.webkit.org/show_bug.cgi?id=202418) | Devon Govett | 2022-09-01 |
 | Bug  | Browser   | Chrome  | [Meter element, and new ARIA meter role, should be exposed via IA2_ROLE_LEVEL_BAR; not ROLE_SYSTEM_PROGRESSBAR](https://bugs.chromium.org/p/chromium/issues/detail?id=944542) |
 | Bug  | Browser   | Chrome  | [compositions should end with "insertFromComposition" input events](https://bugs.chromium.org/p/chromium/issues/detail?id=1022204) | Devon Govett | 2021-01-28 |
 | Bug  | Browser   | Chrome  | [Intl.DateTimeFormat formatting time that matches timezone offset produces 24:00:00](https://bugs.chromium.org/p/chromium/issues/detail?id=1045791) | Devon Govett | 2021-07-14 |
 | Bug  | Browser   | Firefox | [The left and right keyboard navigation of radio buttons is backwards.](https://bugzilla.mozilla.org/show_bug.cgi?id=1603156) |
 | Bug  | Browser   | Firefox | [calling this.blur() in onfocus handler or this.focus() in an onblur handler do not work](https://bugzilla.mozilla.org/show_bug.cgi?id=53579) |
+| Bug  | Browser   | Firefox | [[css-grid][flex]Intrinsic size on grid-subflex / subbitem keeps the image width whilst image is resized.](https://bugzilla.mozilla.org/show_bug.cgi?id=1436180) | Rob Snow | 2021-8-20 |
+| Bug  | Browser | Firefox | [Intl.DateTimeFormat: wrong era "A" instead of "AD" for Gregorian calendar using `era: 'short'` option](https://bugzilla.mozilla.org/show_bug.cgi?id=1752253) | Devon Govett | 2022-05-19 |
 | Bug  | Library   | React   | [Mouseenter event not triggered when cursor moves from disabled button](https://github.com/facebook/react/issues/10109) | Rob Snow | 2020-12-1 |
 | Feat | Browser   | Chrome  | [ImplementWheelEvent.webkitDirectionInvertedFromDevice ](https://bugs.chromium.org/p/chromium/issues/detail?id=156551) | Devon Govett | 2020-10-29 |
-| Feat | Browser   | WebKit  | [Enable ability to prevent scrolling in Element.focus()](https://bugs.webkit.org/show_bug.cgi?id=178583) |
 | Feat | Browser   | Firefox | [HTML `<meter>` not spoken by screen readers](https://bugzilla.mozilla.org/show_bug.cgi?id=1460378)
 | Feat | Spec      | UI Events | [Expose 'direction-inversion' in wheel events](https://github.com/w3c/uievents/issues/57) | Devon Govett | 2020-10-29 |
 | Bug  | Spec      | ARIA    | [Combobox shouldn't need aria-controls until the popup is rendered](https://github.com/w3c/aria/issues/1334) | James Nurthen | 2020-10-07 |
-| Bug  | Browser   | Firefox | [[css-grid][flex]Intrinsic size on grid-subflex / subbitem keeps the image width whilst image is resized.](https://bugzilla.mozilla.org/show_bug.cgi?id=1436180) | Rob Snow | 2021-8-20 |
 | Bug  | AT  | aXe | [Bug: does not correctly handle the option to have elements with role="group" in a listbox context ARIA 1.2](https://github.com/dequelabs/axe-core/issues/3152) |   | 2021-9-7 |
-| Bug  | Browser   | WebKit  | [PointerEvent has 0 as pressure when the input device is not pressure-sensitive](https://bugs.webkit.org/show_bug.cgi?id=206216) | Daniel Lu | 2021-11-10 |
-| Bug  | Browser   | WebKit  | [Interop issue with position: sticky within contain: paint](https://bugs.webkit.org/show_bug.cgi?id=238016)
-| Bug  | Browser | Firefox | [Intl.DateTimeFormat: wrong era "A" instead of "AD" for Gregorian calendar using `era: 'short'` option](https://bugzilla.mozilla.org/show_bug.cgi?id=1752253) | Devon Govett | 2022-05-19 |
 
 ## Original issues we haven't tried to fix yet
 
