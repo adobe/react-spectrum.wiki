@@ -98,7 +98,7 @@ These are issues that were originally opened by the React Spectrum team and we h
 
 | Type | Category | Project | Name | Author | Submit Date |
 | ---- | -------- | ------- | ---- | ------ | ----------- |
-| Bug | Browser   | Firefox | [Click fired on wrong element in responsive touch simulation mode](https://bugzilla.mozilla.org/show_bug.cgi?id=1692033) | Rob Snow | 2021-02-10 |
+| Bug | Browser   | Firefox | [Click fired on wrong element in touch compared to mouse](https://bugzilla.mozilla.org/show_bug.cgi?id=1692033) | Rob Snow | 2021-02-10 |
 | Bug | Browser   | Chrome  | [Click fired on wrong element in responsive mode](https://bugs.chromium.org/p/chromium/issues/detail?id=1150073) | Rob Snow | 2020-11-17 |
 | Bug | Browser   | WebKit  | [AX: Safari/VoiceOver: Table headers aria-describedby isn't announced by VoiceOver](https://bugs.webkit.org/show_bug.cgi?id=228573) | Daniel Lu | 2021-07-28 |
 | Bug | AT   | VoiceOver  | [AX: [macOS][Accessibility][VoiceOver] VoiceOver fails to announce selected state for rows within WAI-ARIA data grid](https://bugs.webkit.org/show_bug.cgi?id=235068) | Michael Jordan | 2021-01-05 |
