@@ -32,6 +32,7 @@ If you are on an old version of TableView and you cannot update to the latest, y
 4.  Run `yarn patch-package @react-stately/layout`
 
 **Turn off sticky positioning for Chrome v105+ only**
+
 Please refer to [our PR](https://github.com/adobe/react-spectrum/pull/3504) for the code changes needed.
 
 
