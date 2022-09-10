@@ -41,16 +41,17 @@ If you are on an old version of TableView and you cannot update to the latest, y
 
 Please refer to [our PR](https://github.com/adobe/react-spectrum/pull/3504) for the code changes needed.
 
+## FAQs
+Q: How do I know if we are affected?
 
-
-FAQs
-Q: How do I know if we are affected
 A: You are affected if you are using React Spectrum v3 TabbleView with checkbox selection. If you scroll a TableView that has checkbox selection enabled on the latest version of Chrome/Edge (v105+), the page will crash.
 
 Q: Are other components affected?
+
 A: No other components are affect as far as we are aware.
 
 Q: When will this be fixed in Chrome?
+
 A: Unknown. Follow [this bug report](https://bugs.chromium.org/p/chromium/issues/detail?id=1359961) for updates.
 
 
