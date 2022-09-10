@@ -4,7 +4,7 @@ Options for teams to fix:
 
 ### **Upgrade React Spectrum:**
 
-Upgrade to @adobe/react-spectrum@3.21.2 to pull the temporary fix which disables the sticky positioning for Chrome v105 only.
+Upgrade to `@adobe/react-spectrum@3.21.2` to pull the temporary fix which disables the sticky positioning for Chrome v105 only.
 
 ### **Using resolutions (yarn)/overrides (npm):**
 
