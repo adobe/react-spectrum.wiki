@@ -28,7 +28,7 @@ or for npm:
 ```
 
 ### **Using patch-package:**
-If you are on an old version of TableView and you cannot update to the latest, you can use [patch-package](https://github.com/ds300/patch-package) to patch the your current version using one of the options below.
+If you are on an old version of TableView and you cannot update to the latest, you can use [patch-package](https://github.com/ds300/patch-package) to patch your current version using one of the options below.
 
 **Turn off sticky positioning for all browsers (easiest)**
 
