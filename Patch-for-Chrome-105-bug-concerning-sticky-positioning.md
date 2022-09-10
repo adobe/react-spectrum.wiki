@@ -44,11 +44,11 @@ Please refer to [our PR](https://github.com/adobe/react-spectrum/pull/3504) for 
 ## FAQs
 Q: How do I know if we are affected?
 
-A: You are affected if you are using React Spectrum v3 TabbleView with checkbox selection. If you scroll a TableView that has checkbox selection enabled on the latest version of Chrome/Edge (v105+), the page will crash.
+A: You are affected if you are using React Spectrum v3 TableView with checkbox selection. If you scroll a TableView that has checkbox selection enabled on the latest version of Chrome/Edge (v105+), the page will crash.
 
 Q: Are other components affected?
 
-A: No other components are affect as far as we are aware.
+A: No other components are affected as far as we are aware.
 
 Q: When will this be fixed in Chrome?
 
