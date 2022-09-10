@@ -1,4 +1,4 @@
-The latest release of Chrome and Edge (v105 and above) contains [a bug](https://bugs.chromium.org/p/chromium/issues/detail?id=1359961) that causes the page to crash when using sticky positioning. This affects React Spectrum TableView with checkbox selection and scrolling. React Spectrum has released a patch to temporarily remove the sticky positioning from TableView in affected versions of Chrome/Edge. Once Chromium releases a fix, we will re-instate sticky positioning. ** Please note this only affects TableViews **with selection enabled.**
+The latest release of Chrome and Edge (v105 and above) contains [a bug](https://bugs.chromium.org/p/chromium/issues/detail?id=1359961) that causes the page to crash when using sticky positioning. This affects React Spectrum v3 TableView with checkbox selection and scrolling. React Spectrum has released a patch to temporarily remove the sticky positioning from TableView in affected versions of Chrome/Edge. Once Chromium releases a fix, we will re-instate sticky positioning. ** Please note this only affects TableViews **with selection enabled.**
 
 Options for teams to fix:
 
