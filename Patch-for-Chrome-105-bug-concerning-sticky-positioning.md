@@ -22,14 +22,16 @@ If you cannot update all React Spectrum components, you can update just TableVie
 `}`
 
 ### **Using patch-package:**
-Turn off sticky positioning for all browsers (easiest)
+If you are on an old version of TableView and you cannot update to the latest, you can use [patch-package](https://github.com/ds300/patch-package) to patch the your current version using one of the options below.
+
+**Turn off sticky positioning for all browsers (easiest)**
 
 1.  Run `yarn add patch-package –dev`
 2.  Edit node_modules/@react-stately/layout/dist/module.js
 3.  Find instances of `isSticky =` and comment out.
 4.  Run `yarn patch-package @react-stately/layout`
 
-Turn off sticky positioning for Chrome v105+ only
+**Turn off sticky positioning for Chrome v105+ only**
 Please refer to [our PR](https://github.com/adobe/react-spectrum/pull/3504) for the code changes needed.
 
 
