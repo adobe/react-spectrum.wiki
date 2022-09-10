@@ -34,7 +34,7 @@ If you are on an old version of TableView and you cannot update to the latest, y
 
 1.  Run `yarn add patch-package –dev`
 2.  Edit node_modules/@react-stately/layout/dist/module.js
-3.  Find instances of `isSticky =` and comment out.
+3.  Find instances of `isSticky =` and comment out the line.
 4.  Run `yarn patch-package @react-stately/layout`
 
 **Turn off sticky positioning for Chrome v105+ only**
