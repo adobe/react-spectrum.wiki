@@ -10,16 +10,22 @@ Upgrade to @adobe/react-spectrum@3.21.2 to pull the temporary fix which disables
 
 If you cannot update all React Spectrum components, you can update just TableView using package manager resolutions/overrides.
 
-`"resolutions": {`
-  `"@react-spectrum/table": "3.3.2"`
-`}`
+For yarn, add the following to your package.json:
 
- or
+```json
+"resolutions": {
+  "@react-spectrum/table": "3.3.2"
+}
+```
 
-`"overrides": {`
-  `"@react-spectrum/table": "3.3.2",`
-  `"@react-stately/layout": "3.7.1"`
-`}`
+or for npm:
+
+```json
+"overrides": {
+  "@react-spectrum/table": "3.3.2",
+  "@react-stately/layout": "3.7.1"
+}
+```
 
 ### **Using patch-package:**
 If you are on an old version of TableView and you cannot update to the latest, you can use [patch-package](https://github.com/ds300/patch-package) to patch the your current version using one of the options below.
