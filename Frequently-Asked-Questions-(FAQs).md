@@ -4,6 +4,13 @@ Tooltips need to be accessible to keyboard and screen reader users, so we want t
 
 If you need to display some additional context, consider using [ContextualHelp](https://react-spectrum.adobe.com/react-spectrum/ContextualHelp.html).
 
+## Can I put a Tooltip on a Textfield?
+
+Short answer, no.
+You can conclude this from the spectrum docs https://spectrum.adobe.com/page/tooltip/ even if it doesn’t state it explicitly, every TextField has a ContextualHelp.
+In addition, it says “Use tooltips to describe icons” of which a TextField will never be an icon, it's a TextField.
+It also says “Don’t use tooltips to communicate crucial information”. Putting a TextField's label in a Tooltip would count as crucial information.
+
 ## Why don't my tooltips appear on Mobile?
 
 Tooltips are displayed on hover and on keyboard focus. These do not exist in touch interactions common to mobile devices. Tooltips should not be used for critical information; instead, consider using [ContextualHelp](https://react-spectrum.adobe.com/react-spectrum/ContextualHelp.html).
