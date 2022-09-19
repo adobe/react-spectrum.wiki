@@ -91,6 +91,7 @@ These are issues that were not originally opened by the React Spectrum team, but
 | Feat | Spec      | UI Events | [Expose 'direction-inversion' in wheel events](https://github.com/w3c/uievents/issues/57) | Devon Govett | 2020-10-29 |
 | Bug  | Spec      | ARIA    | [Combobox shouldn't need aria-controls until the popup is rendered](https://github.com/w3c/aria/issues/1334) | James Nurthen | 2020-10-07 |
 | Bug  | AT  | aXe | [Bug: does not correctly handle the option to have elements with role="group" in a listbox context ARIA 1.2](https://github.com/dequelabs/axe-core/issues/3152) |   | 2021-9-7 |
+| BUG  | Browser  | Firefox | [overflow:auto causes DIV to get tab focus even if it has no scrollbars](https://bugzilla.mozilla.org/show_bug.cgi?id=616594) |   |   |
 
 ## Original issues we haven't tried to fix yet
 
