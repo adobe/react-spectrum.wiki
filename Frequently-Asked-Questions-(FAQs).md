@@ -11,6 +11,8 @@ You can conclude this from the spectrum docs https://spectrum.adobe.com/page/too
 In addition, it says “Use tooltips to describe icons” of which a TextField will never be an icon, it's a TextField.
 It also says “Don’t use tooltips to communicate crucial information”. Putting a TextField's label in a Tooltip would count as crucial information.
 
+Consider adding a [description](https://react-spectrum.adobe.com/react-spectrum/TextField.html#help-text) if you need to provide additional information about the field.
+
 ## Why don't my tooltips appear on Mobile?
 
 Tooltips are displayed on hover and on keyboard focus. These do not exist in touch interactions common to mobile devices. Tooltips should not be used for critical information; instead, consider using [ContextualHelp](https://react-spectrum.adobe.com/react-spectrum/ContextualHelp.html).
