@@ -17,6 +17,10 @@ Consider adding a [description](https://react-spectrum.adobe.com/react-spectrum/
 
 Tooltips are displayed on hover and on keyboard focus. These do not exist in touch interactions common to mobile devices. Tooltips should not be used for critical information; instead, consider using [ContextualHelp](https://react-spectrum.adobe.com/react-spectrum/ContextualHelp.html).
 
+## Why shouldn't I have a Popover open on hover over a button?
+
+Hoverable actions are not accessible and would exclude keyboard-only, screen reader, and mobile users, as they would not be able to open this Popover. This is why Tooltips display on both hover and focus and aren't available on mobile devices. For Popovers/Dialogs the primary action of the button (trigger) is to display them. If the desired functionality is critical information via a Popover as a giant Tooltip, consider using [ContextualHelp](https://react-spectrum.adobe.com/react-spectrum/ContextualHelp.html).
+
 ## Why don't Buttons use a pointer cursor?
 
 This matches Spectrum's cursor guidelines, which specify that most clickable elements (with the exception of links), should use an arrow cursor for all states, including hover and down.
