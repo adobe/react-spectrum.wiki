@@ -109,6 +109,7 @@ These are issues that were originally opened by the React Spectrum team and we h
 | Bug | Browser   | WebKit  | [Text within dragged element is dimmed on iPad](https://bugs.webkit.org/show_bug.cgi?id=223595) | Devon Govett | 2021-03-22  |
 | Bug | Browser   | Firefox  | [Incorrect height measured when "overflow" style is changed in textarea](https://bugzilla.mozilla.org/show_bug.cgi?id=1787062) | Daniel Lu | 2022-08-24  |
 | Bug | Browser   | Firefox  | [Scroll position of textarea is lost if "overflow" style is modified](https://bugzilla.mozilla.org/show_bug.cgi?id=1787969) | Daniel Lu | 2022-08-29  |
+| Bug | Browser   | Firefox  | [Click count (event.detail) is different compared to Chrome/Safari when clicking a label element](https://bugzilla.mozilla.org/show_bug.cgi?id=1796300) | Rob Snow | 2022-10-19  |
 
 ## Duplicate issues we're trying to fix
 
