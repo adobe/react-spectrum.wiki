@@ -26,4 +26,21 @@ Hoverable actions are not accessible and would exclude keyboard-only, screen rea
 This matches Spectrum's cursor guidelines, which specify that most clickable elements (with the exception of links), should use an arrow cursor for all states, including hover and down.
 
 The intent is to better match native browser `<button>` behavior, the [CSS spec](https://www.w3.org/TR/CSS2/ui.html), [Microsoft interface guidelines](https://docs.microsoft.com/en-us/windows/apps/design/input/mouse-interactions#cursors) and [Apple interface guidelines](https://developer.apple.com/design/human-interface-guidelines/inputs/pointing-devices/).
+
+## How can I select text in a TableView cell?
+
+You'll need to wrap your text in a span with `user-select: none` and prevent mouse events from bubbling to the row:
+
+```jsx
+<Cell>
+  <span
+    style={{ cursor: "text", WebkitUserSelect: "text" }}
+    onPointerDown={(e) => e.stopPropagation()}
+    onMouseDown={(e) => e.stopPropagation()}
+  >
+    Selectable Text
+  </span>
+</Cell>
+```
+or see this [codesandbox](https://codesandbox.io/s/brave-glade-h78ge?file=/src/App.js).
  
