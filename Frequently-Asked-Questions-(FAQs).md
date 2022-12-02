@@ -44,3 +44,5 @@ You'll need to wrap your text in a span with `user-select: none` and prevent mou
 ```
 or see this [codesandbox](https://codesandbox.io/s/brave-glade-h78ge?file=/src/App.js).
  
+## Why did the Spectrum colors change when I upgraded (v3.23+)
+See our [2022-11-15 release notes](https://react-spectrum.adobe.com/releases/2022-11-15.html#spectrum-color-update) for more detail
