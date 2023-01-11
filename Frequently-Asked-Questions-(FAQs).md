@@ -46,3 +46,15 @@ or see this [codesandbox](https://codesandbox.io/s/brave-glade-h78ge?file=/src/A
  
 ## Why did the Spectrum colors change when I upgraded (v3.23+)
 See our [2022-11-15 release notes](https://react-spectrum.adobe.com/releases/2022-11-15.html#spectrum-color-update) for more detail
+
+## How do I create a custom icon?
+You may use the following code example to create a custom SVG icon using React Spectrum. In addition to facilitating your custom icon(s), Spectrum provides [Workflow Icons](https://react-spectrum.adobe.com/react-spectrum/workflow-icons.html).
+
+```jsx
+import {Icon} from '@react-spectrum/icon';
+
+...
+<Icon>
+  <CustomSVG />
+</Icon>
+```
