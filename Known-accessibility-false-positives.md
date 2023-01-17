@@ -85,3 +85,25 @@ https://github.com/adobe/react-spectrum/blob/main/packages/@react-aria/overlays/
 **Resolution:**
 
 No workaround as of yet.
+
+***
+
+### TableView
+
+**Error Message:**
+
+    Certain ARIA roles must contain particular children.
+
+**Root Cause:**
+
+The TableView body div has a `tabIndex={-1}` applied to it to prevent it from being tabbable in FireFox. This however causes the axe dev tools plugin to list that node as an issue, presumably since a (programatically) focusable + presentational element is exposed with [implicit native semantics](https://www.digitala11y.com/presentation-role/) and thus said body div is expected to have one of the grid supported child roles (row/rowgroup). 
+
+**Related Links**
+
+https://github.com/adobe/react-spectrum/pull/3520
+
+**Resolution:**
+
+No workaround as of yet.
+
+***
