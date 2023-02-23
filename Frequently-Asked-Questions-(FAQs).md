@@ -29,7 +29,7 @@ The intent is to better match native browser `<button>` behavior, the [CSS spec]
 
 ## How can I select text in a TableView cell?
 
-You'll need to wrap your text in a span with `user-select: none` and prevent mouse events from bubbling to the row:
+You'll need to wrap your text in a span and prevent mouse events from bubbling to the row:
 
 ```jsx
 <Cell>
