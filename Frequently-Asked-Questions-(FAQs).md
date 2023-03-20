@@ -46,3 +46,9 @@ or see this [codesandbox](https://codesandbox.io/s/brave-glade-h78ge?file=/src/A
  
 ## Why did the Spectrum colors change when I upgraded (v3.23+)
 See our [2022-11-15 release notes](https://react-spectrum.adobe.com/releases/2022-11-15.html#spectrum-color-update) for more detail
+
+## Why are there errors after upgrading a react-spectrum package?
+
+If your application stops working after upgrading any react-spectrum package, it's likely your application has multiple versions of react-spectrum packages. To check if your application has multiple versions, you can run [this script](https://gist.github.com/jluyau/9024db3527788030312332075745469b) on your package.lock or yarn.lock file.
+
+The script will output the react-spectrum packages that have multiple versions, and you should resolve the versions to get your application working again.
