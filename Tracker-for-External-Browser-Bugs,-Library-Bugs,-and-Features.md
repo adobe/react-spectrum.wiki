@@ -111,6 +111,9 @@ These are issues that were originally opened by the React Spectrum team and we h
 | Bug | Browser   | Firefox  | [Scroll position of textarea is lost if "overflow" style is modified](https://bugzilla.mozilla.org/show_bug.cgi?id=1787969) | Daniel Lu | 2022-08-29  |
 | Bug | Browser   | Firefox  | [Click count (event.detail) is different compared to Chrome/Safari when clicking a label element](https://bugzilla.mozilla.org/show_bug.cgi?id=1796300) | Rob Snow | 2022-10-19  |
 | Bug | AT   | Talkback  | [Element with role=link is not available when swiping through page](https://issuetracker.google.com/issues/267670776?pli=1) | James Nurthen| 2023-2-2  |
+| Bug | AT   | Talkback  | [Talkback is unable to access combobox dropdown options via swiping left/right 
+](https://issuetracker.google.com/issues/274660397) | Daniel Lu| 2023-3-21  |
+
 
 ## Duplicate issues we're trying to fix
 
