@@ -29,7 +29,9 @@ The intent is to better match native browser `<button>` behavior, the [CSS spec]
 
 ## How can I select text in a TableView cell?
 
-You'll need to wrap your text in a span and prevent mouse events from bubbling to the row:
+### Copying a single cell
+
+If you only want to allow selecting the content of a single cell at a time, for example, to allow copying an object id, you can wrap your text in a span and prevent mouse events from bubbling to the row. Note that this will also prevent other actions from occurring on the table row when clicking on this cell, such as row selection and actions. A user will need to click on a different cell in order to perform those actions (if available).
 
 ```jsx
 <Cell>
@@ -42,7 +44,13 @@ You'll need to wrap your text in a span and prevent mouse events from bubbling t
   </span>
 </Cell>
 ```
-or see this [codesandbox](https://codesandbox.io/s/brave-glade-h78ge?file=/src/App.js).
+See this [codesandbox](https://codesandbox.io/s/brave-glade-h78ge?file=/src/App.js) for an example.
+
+### Copying multiple cells
+
+If you want to allow copying the contents of an entire row, or multiple rows at once, for example to allow pasting into Excel, you'll need to set up an action outside the table. TableView uses virtualized scrolling, which means that only the cells that are currently visible are in the DOM. Therefore text selection across cells when some of them are out of view is not possible, and the formatting on paste may be garbled. For these reasons, it is better to offer an option to copy the contents of the selected rows in a format like CSV using a button outside the table, such as in an [ActionBar](https://react-spectrum.adobe.com/react-spectrum/ActionBar.html) or row level menu.
+
+See this [codesandbox](https://codesandbox.io/s/pensive-night-m9mp89?file=/src/App.js) for an example.
  
 ## Why did the Spectrum colors change when I upgraded (v3.23+)
 See our [2022-11-15 release notes](https://react-spectrum.adobe.com/releases/2022-11-15.html#spectrum-color-update) for more detail
