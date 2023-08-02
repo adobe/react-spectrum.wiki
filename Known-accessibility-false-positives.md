@@ -64,7 +64,7 @@ HiddenSelect: https://github.com/adobe/react-spectrum/blob/main/packages/@react-
 
 **Resolution:**
 
-No workaround as of yet.
+No workaround as of yet. The problematic element is automatically labeled with the following data attribute referencing the equivalent AXE rule: `data-a11y-ignore="aria-hidden-focus"`. Please use this data attribute to exclude the element from your automated accessibility testing tools.
 
 ***
 
