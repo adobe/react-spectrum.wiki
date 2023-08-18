@@ -31,6 +31,7 @@ These are issues that were originally found, reported, and worked around by the 
 | Bug | Browser | Chrome  | [ondragstart still fires when pointerdown and mousedown events are defaultPrevented](https://bugs.chromium.org/p/chromium/issues/detail?id=1304488) | Daniel Lu | 2022-03-08 |
 | Bug | Browser | Chrome  | [Touch-drag: dragend's dataTransfer's dropEffect is always "none", even when set in dragover](https://bugs.chromium.org/p/chromium/issues/detail?id=1353951) | Daniel Lu | 2022-08-17 |
 | Bug | Browser   | Chrome  | [dataTransfer.effectAllowed is always "copyMove" on Android](https://bugs.chromium.org/p/chromium/issues/detail?id=1359182) | Devon Govett | 2022-09-01 |
+| Bug | Browser   | Chrome  | [Extraneous blur events fired by VoiceOver with relatedTarget null](https://bugs.chromium.org/p/chromium/issues/detail?id=1473752) | Devon Govett | 2023-08-17 |
 | Bug | AT   | Talkback  | [Talkback does not act correctly for input type=range which have different max and min](https://issuetracker.google.com/issues/175959402) | James Nurthen | 2020-12-18 |
 | Bug | AT   | Talkback  | [Talkback acts strangely when step used with input type=range](https://issuetracker.google.com/issues/175917356) | James Nurthen | 2020-12-18 |
 | Bug | AT   | Talkback  | [Talkback cannot reduce a slider with negative range](https://issuetracker.google.com/issues/175930703) | James Nurthen | 2020-12-18 |
