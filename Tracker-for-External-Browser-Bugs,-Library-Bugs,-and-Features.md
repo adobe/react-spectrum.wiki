@@ -86,6 +86,7 @@ These are issues that were not originally opened by the React Spectrum team, but
 | Bug  | Browser   | Firefox | [calling this.blur() in onfocus handler or this.focus() in an onblur handler do not work](https://bugzilla.mozilla.org/show_bug.cgi?id=53579) |
 | Bug  | Browser   | Firefox | [[css-grid][flex]Intrinsic size on grid-subflex / subbitem keeps the image width whilst image is resized.](https://bugzilla.mozilla.org/show_bug.cgi?id=1436180) | Rob Snow | 2021-8-20 |
 | Bug  | Browser | Firefox | [Intl.DateTimeFormat: wrong era "A" instead of "AD" for Gregorian calendar using `era: 'short'` option](https://bugzilla.mozilla.org/show_bug.cgi?id=1752253) | Devon Govett | 2022-05-19 |
+| Bug  | Browser | Firefox | [Keypress not recognised as user event for popup blocker](https://bugzilla.mozilla.org/show_bug.cgi?id=257870) | Devon Govett | |
 | Bug  | Library   | React   | [Mouseenter event not triggered when cursor moves from disabled button](https://github.com/facebook/react/issues/10109) | Rob Snow | 2020-12-1 |
 | Feat | Browser   | Chrome  | [ImplementWheelEvent.webkitDirectionInvertedFromDevice ](https://bugs.chromium.org/p/chromium/issues/detail?id=156551) | Devon Govett | 2020-10-29 |
 | Feat | Browser   | Firefox | [HTML `<meter>` not spoken by screen readers](https://bugzilla.mozilla.org/show_bug.cgi?id=1460378)
