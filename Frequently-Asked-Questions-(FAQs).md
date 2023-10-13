@@ -60,3 +60,7 @@ See our [2022-11-15 release notes](https://react-spectrum.adobe.com/releases/202
 If your application stops working after upgrading any react-spectrum package, or the styles appear wrong or missing, it's likely your application has multiple versions of react-spectrum packages. To check if your application has multiple versions, you can run [this script](https://gist.github.com/jluyau/9024db3527788030312332075745469b) on your package.lock or yarn.lock file.
 
 The script will output the react-spectrum packages that have multiple versions, and you should resolve the versions to get your application working again.
+
+## Why are my tests failing after upgrading a react-spectrum package?
+
+Some releases may include updates to our build infrastructure that results in changes to the format of the CSS class names used by React Spectrum. If your app or tests are relying on CSS selectors such as [class^="spectrum-Button"], you'll need to make updates. The simplest short-term solution is to change from ^= (starts with) to *= (contains), but as a reminder, Spectrum class names are considered implementation details that may change at any time so you should not rely on them. Instead, we recommend using attributes like role or data-testid to query for elements in tests, and ref to access elements in components. See the [Testing](https://react-spectrum.adobe.com/react-spectrum/testing.html) guide to learn more.
