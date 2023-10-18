@@ -114,6 +114,7 @@ These are issues that were originally opened by the React Spectrum team and we h
 | Bug | Browser   | Firefox  | [Click count (event.detail) is different compared to Chrome/Safari when clicking a label element](https://bugzilla.mozilla.org/show_bug.cgi?id=1796300) | Rob Snow | 2022-10-19  |
 | Bug | AT   | Talkback  | [Element with role=link is not available when swiping through page](https://issuetracker.google.com/issues/267670776?pli=1) | James Nurthen| 2023-2-2  |
 | Bug | AT   | Talkback  | [Talkback is unable to access combobox dropdown options via swiping left/right](https://issuetracker.google.com/issues/274660397) | Daniel Lu| 2023-3-21  |
+| Bug | Browser   | Firefox  | [Indeterminate progress bar gets set a value of 50](https://bugzilla.mozilla.org/show_bug.cgi?id=1859925) | Yihui Liao | 2023-10-18  |
 
 
 ## Duplicate issues we're trying to fix
