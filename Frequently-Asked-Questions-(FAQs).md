@@ -52,9 +52,9 @@ If you want to allow copying the contents of an entire row, or multiple rows at 
 
 See this [codesandbox](https://codesandbox.io/s/pensive-night-m9mp89?file=/src/App.js) for an example.
  
-## How should I render a React Spectrum table which should be controlled by an outer scroll bar (such as body)?
+## Why do I need a constrained height on my React Spectrum TableView?
 
-We do not support this yet. For now, React Spectrum tables must be given a height and handle scrolling themselves. Not providing a height can result in crashes.
+We do not support external scrolling to control the virtualization yet. Until we do, not providing a height may cause unpredictable behavior.
 
 ## Why did the Spectrum colors change when I upgraded (v3.23+)
 See our [2022-11-15 release notes](https://react-spectrum.adobe.com/releases/2022-11-15.html#spectrum-color-update) for more detail
