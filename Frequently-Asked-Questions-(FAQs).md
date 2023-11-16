@@ -54,7 +54,7 @@ See this [codesandbox](https://codesandbox.io/s/pensive-night-m9mp89?file=/src/A
  
 ## Why do I need a constrained height on my React Spectrum TableView?
 
-We do not support external scrolling to control the virtualization yet. Until we do, not providing a height may cause unpredictable behavior.
+We do not support external scrolling to control the virtualization. Until we do, not providing a height may cause unpredictable behavior.
 
 ## Why did the Spectrum colors change when I upgraded (v3.23+)
 See our [2022-11-15 release notes](https://react-spectrum.adobe.com/releases/2022-11-15.html#spectrum-color-update) for more detail
