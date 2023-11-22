@@ -56,6 +56,10 @@ See this [codesandbox](https://codesandbox.io/s/pensive-night-m9mp89?file=/src/A
 
 We do not support external scrolling to control the virtualization. Until we do, not providing a height may cause unpredictable behavior.
 
+## Can I specify a maximum height for my ComboBox/Picker/Menu/etc dropdown?
+
+We do not support setting a maximum height for any of our dropdown components as per [Spectrum Design](https://spectrum.adobe.com/page/picker/#Menu-height). We've done this to emulate native dropdowns and to expose as many option as possible to users for a simpler UX (minimal scrolling required).
+
 ## Why did the Spectrum colors change when I upgraded (v3.23+)
 See our [2022-11-15 release notes](https://react-spectrum.adobe.com/releases/2022-11-15.html#spectrum-color-update) for more detail
 
