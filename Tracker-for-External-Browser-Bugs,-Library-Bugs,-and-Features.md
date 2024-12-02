@@ -21,6 +21,9 @@ These are issues that were originally found, reported, and worked around by the 
 | Bug | Browser   | WebKit  | [dragleave and drop events are not fired if dropEffect is set to link on iOS](https://bugs.webkit.org/show_bug.cgi?id=244701) | 2022-09-01 |
 | Bug | Browser   | WebKit  | [AX: Label of aria grid is not announced when contained within a main landmark](https://bugs.webkit.org/show_bug.cgi?id=239920) | Devon Govett | 2022-04-29 |
 | Bug | Browser   | WebKit  | [ Intl.DateTimeFormat returns ethiopic-amete-alem rather than ethioaa for calendar in resolvedOptions](https://bugs.webkit.org/show_bug.cgi?id=241564) | Devon Govett | 2022-06-13 |
+| Bug | Browser   | WebKit  | [Regression in Safari 18: all: revert-layer breaks due to style changes on parent elements](https://bugs.webkit.org/show_bug.cgi?id=280307) | 2024-09-24 |
+| Bug | Browser   | WebKit  | [bdo element uses bidi-override instead of isolate-override](https://bugs.webkit.org/show_bug.cgi?id=283765) | 2024-11-27 |
+| Bug | Browser   | WebKit  | [Safari 18 regression: all: revert-layer is broken when CSS properties are inherited](https://bugs.webkit.org/show_bug.cgi?id=283942) | 2024-12-02 |
 | Bug | Browser   | Firefox | [Mouse events not guaranteed to fire after pointer events](https://bugzilla.mozilla.org/show_bug.cgi?id=1675846) | Rob Snow | 2020-11-06 |
 | Bug  | Browser | Firefox | [[Bug] Talkback doesn't explicitly announce aria-disabled `li` element](https://bugzilla.mozilla.org/show_bug.cgi?id=1689718) | Daniel Lu| 2021-01-29 |
 | Bug  | Browser | Firefox | [selectstart event does not fire for Select All command](https://bugzilla.mozilla.org/show_bug.cgi?id=1742153) | Devon Govett | 2021-11-19 |
