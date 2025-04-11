@@ -106,4 +106,19 @@ https://github.com/adobe/react-spectrum/pull/3520
 
 No workaround as of yet.
 
+
+**Error Message:**
+
+    Scrollable region must have keyboard access.
+
+**Root Cause:**
+
+The scrollable region of TableView is inside the table. When a TableView first renders, the outer most element is focusable so that we can move focus where it needs to go inside the TableView depending on if the TableView is full, empty, or empty with a focusable element in the empty message. Once a user keyboard navigates to the TableView, focus will move inside appropriately and a focusable element will be inside the scrolling region, fulfilling this requirement.
+
+**Related Links**
+
+**Resolution:**
+
+No way to mute message at this time.
+
 ***
