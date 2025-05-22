@@ -25,6 +25,7 @@ These are issues that were originally found, reported, and worked around by the 
 | Bug | Browser   | WebKit  | [bdo element uses bidi-override instead of isolate-override](https://bugs.webkit.org/show_bug.cgi?id=283765) | Devon Govett | 2024-11-27 |
 | Bug | Browser   | WebKit  | [Safari 18 regression: all: revert-layer is broken when CSS properties are inherited](https://bugs.webkit.org/show_bug.cgi?id=283942) | Devon Govett | 2024-12-02 |
 | Bug | Browser   | WebKit  | [all: revert-layer breaks em-based sizing units in SVGs](https://codepen.io/devongovett/pen/PwYWMrV) | Devon Govett | 2024-12-17 |
+| Bug | Browser   | WebKit  | [Incorrect date formatting in Gregorian-derived calendars before 1582](https://bugs.webkit.org/show_bug.cgi?id=293431) | Devon Govett | 2025-05-22 |
 | Bug | Browser   | Firefox | [Mouse events not guaranteed to fire after pointer events](https://bugzilla.mozilla.org/show_bug.cgi?id=1675846) | Rob Snow | 2020-11-06 |
 | Bug  | Browser | Firefox | [[Bug] Talkback doesn't explicitly announce aria-disabled `li` element](https://bugzilla.mozilla.org/show_bug.cgi?id=1689718) | Daniel Lu| 2021-01-29 |
 | Bug  | Browser | Firefox | [selectstart event does not fire for Select All command](https://bugzilla.mozilla.org/show_bug.cgi?id=1742153) | Devon Govett | 2021-11-19 |
@@ -36,6 +37,7 @@ These are issues that were originally found, reported, and worked around by the 
 | Bug | Browser | Chrome  | [Touch-drag: dragend's dataTransfer's dropEffect is always "none", even when set in dragover](https://bugs.chromium.org/p/chromium/issues/detail?id=1353951) | Daniel Lu | 2022-08-17 |
 | Bug | Browser   | Chrome  | [dataTransfer.effectAllowed is always "copyMove" on Android](https://bugs.chromium.org/p/chromium/issues/detail?id=1359182) | Devon Govett | 2022-09-01 |
 | Bug | Browser   | Chrome  | [Extraneous blur events fired by VoiceOver with relatedTarget null](https://bugs.chromium.org/p/chromium/issues/detail?id=1473752) | Devon Govett | 2023-08-17 |
+| Bug | Browser   | Chrome  | [Incorrect date formatting in Gregorian-derived calendars before 1582](https://issues.chromium.org/issues/419464498) | Devon Govett | 2025-05-22 |
 | Bug | AT   | Talkback  | [Talkback does not act correctly for input type=range which have different max and min](https://issuetracker.google.com/issues/175959402) | James Nurthen | 2020-12-18 |
 | Bug | AT   | Talkback  | [Talkback acts strangely when step used with input type=range](https://issuetracker.google.com/issues/175917356) | James Nurthen | 2020-12-18 |
 | Bug | AT   | Talkback  | [Talkback cannot reduce a slider with negative range](https://issuetracker.google.com/issues/175930703) | James Nurthen | 2020-12-18 |
@@ -60,6 +62,7 @@ These are issues that were originally found, reported, and worked around by the 
 | Bug | Spec     | UI Events | [visibilitychange fired in different order when arriving vs departing](https://bugzilla.mozilla.org/show_bug.cgi?id=1708864) | Rob Snow | 2021-04-30 |
 | Bug | Spec     | UI Events | [visibilitychange fires in a bad order](https://bugs.webkit.org/show_bug.cgi?id=225265) | Rob Snow | 2021-04-30 |
 | Bug | Spec     | ECMA 402  | [Default hour-cycle computation can resolve to non-preferred hour format](https://github.com/tc39/ecma402/issues/402) | Devon Govett | 2021-08-19 |
+| Bug | Spec     | ECMA 402  | [Gregorian cutover date](https://github.com/tc39/ecma402/issues/1003) | Devon Govett | 2025-05-21 |
 | Bug | Spec     | Temporal  | [Should PlainYearMonth throw when adding days?](https://github.com/tc39/proposal-temporal/issues/1731) | Devon Govett | 2021-08-19 |
 | Bug | Spec     | Typescript | [ResolvedNumberFormatOptions is missing currencySign option](https://github.com/microsoft/TypeScript/issues/43958) | Rob Snow | 2021-05-4 |
 | Bug | Node     | NumberFormat | [Intl.NumberFormat resolvedOptions style is wrong](https://github.com/nodejs/node/issues/39050) | Rob Snow | 2021-06-15 |
