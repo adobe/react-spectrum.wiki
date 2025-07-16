@@ -122,3 +122,21 @@ The scrollable region of TableView is inside the table. When a TableView first r
 No way to mute message at this time.
 
 ***
+
+### Meter
+
+**Error Message:**
+
+    Elements must only use supported ARIA attributes
+
+**Root Cause:**
+
+This is a bug in AXE.
+
+**Related Links**
+
+https://github.com/dequelabs/axe-core/issues/3768
+
+**Resolution:**
+
+No workaround as of yet.
