@@ -144,3 +144,4 @@ These are issues that were not originally opened by the React Spectrum team, but
 | Bug  | Browser | Chrome | [Issue 229301: Touch initiated drag and drop doesn't work on Windows with touch screen](https://bugs.chromium.org/p/chromium/issues/detail?id=229301&q=dragstart%20touch&can=2) | - | - |
 | Bug  | Browser | Chrome | [sticky + scroll padding + scrollIntoView = bug](https://issues.chromium.org/issues/40067778) | - | - |
 | Bug  | Browser | Safari | [scroll-padding causes unwanted scroll on sticky elements](https://bugs.webkit.org/show_bug.cgi?id=272799) | - | - |
+| Bug  | Browser | Safari | [VoiceOver focus issue in Safari 26 modal dialogs](https://bugs.webkit.org/show_bug.cgi?id=311125) | - | - |
