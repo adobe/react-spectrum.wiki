@@ -124,6 +124,7 @@ These are issues that were originally opened by the React Spectrum team and we h
 | Bug | Browser   | Firefox  | [Indeterminate progress bar gets set a value of 50](https://bugzilla.mozilla.org/show_bug.cgi?id=1859925) | Yihui Liao | 2023-10-18  |
 | Bug | Browser   | Chrome  | [Calling scrollIntoView on container with scrollPadding causes the contents to erroneously scroll](https://issues.chromium.org/issues/365913982) | Daniel Lu | 2024-9-11  |
 | Bug | AT   | Talkback  | [Moving the Talkback cursor in a listbox/gridlist causes the whole list to scroll excessively](https://issuetracker.google.com/issues/483423891) | Daniel Lu | 2026-2-10  |
+| Bug | Browser   | Chrome  | [Scrolling the page with trackpad while dragging a item is very choppy in MacOS Tahoe](https://issues.chromium.org/issues/505313370) | Daniel Lu | 2026-4-22  |
 
 
 ## Duplicate issues we're trying to fix
